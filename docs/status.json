@@ -1,121 +1,121 @@
 {
- "fp": "0dbe37badd8819f1",
- "missed_slates": 9,
- "missed_games": 86,
+ "fp": "d06573b97a0d84f6",
+ "missed_slates": 2,
+ "missed_games": 26,
  "coverage_window": 14,
  "recent": [
   {
    "date": "2026-11-25",
    "games": 14,
-   "pred": false,
-   "odds": false
+   "pred": true,
+   "odds": true
   },
   {
    "date": "2026-11-27",
    "games": 15,
-   "pred": false,
-   "odds": false
+   "pred": true,
+   "odds": true
   },
   {
    "date": "2026-11-28",
    "games": 13,
-   "pred": false,
-   "odds": false
+   "pred": true,
+   "odds": true
   },
   {
    "date": "2026-11-29",
    "games": 2,
-   "pred": false,
-   "odds": false
+   "pred": true,
+   "odds": true
   },
   {
    "date": "2026-11-30",
    "games": 6,
-   "pred": false,
-   "odds": false
+   "pred": true,
+   "odds": true
   },
   {
    "date": "2026-12-01",
    "games": 9,
-   "pred": false,
-   "odds": false
+   "pred": true,
+   "odds": true
   },
   {
    "date": "2026-12-02",
    "games": 3,
-   "pred": false,
-   "odds": false
+   "pred": true,
+   "odds": true
   }
  ],
- "slate_date": "2026-11-23",
- "games": 7,
- "skaters": 252,
- "priced": 234,
- "model_refreshed": "Nov 23, 6:20 PM ET",
- "model_age_min": 12992.6,
- "model_state": "stale",
- "odds_refreshed": "Nov 23, 6:30 PM ET",
- "odds_age_min": 12983.4,
- "odds_state": "stale",
- "built": "Dec 2, 6:53 PM ET",
- "built_utc": "2026-12-02T23:53+00:00",
+ "slate_date": "2026-12-02",
+ "games": 3,
+ "skaters": 108,
+ "priced": 64,
+ "model_refreshed": "Dec 2, 6:54 PM ET",
+ "model_age_min": 3.1,
+ "model_state": "fresh",
+ "odds_refreshed": "Dec 2, 6:45 PM ET",
+ "odds_age_min": 12.8,
+ "odds_state": "fresh",
+ "built": "Dec 2, 6:57 PM ET",
+ "built_utc": "2026-12-02T23:57+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "draftkings",
  "top": [
   {
-   "name": "Valeri Nichushkin",
+   "name": "Dylan Larkin",
    "pos": "F",
-   "matchup": "CBJ @ NJD",
-   "model": 0.2461,
-   "market": 0.162,
-   "blend": 0.1929,
-   "best": 550,
+   "matchup": "TBL @ MTL",
+   "model": 0.3292,
+   "market": 0.312,
+   "blend": 0.3392,
+   "best": 205,
    "book": "draftkings",
-   "ev": 0.2538
+   "ev": 0.0346
   },
   {
-   "name": "Alex Laferriere",
+   "name": "Brayden Point",
    "pos": "F",
-   "matchup": "LAK @ MTL",
-   "model": 0.3253,
-   "market": 0.2378,
-   "blend": 0.2804,
-   "best": 300,
+   "matchup": "TBL @ MTL",
+   "model": 0.3481,
+   "market": 0.319,
+   "blend": 0.3516,
+   "best": 185,
    "book": "draftkings",
-   "ev": 0.1216
+   "ev": 0.0021
   },
   {
-   "name": "Adrian Kempe",
+   "name": "Jake Guentzel",
    "pos": "F",
-   "matchup": "LAK @ MTL",
-   "model": 0.3603,
-   "market": 0.2977,
-   "blend": 0.3399,
-   "best": 210,
+   "matchup": "TBL @ MTL",
+   "model": 0.3654,
+   "market": 0.3746,
+   "blend": 0.3996,
+   "best": 145,
    "book": "draftkings",
-   "ev": 0.0537
+   "ev": -0.021
   },
   {
-   "name": "Mikael Backlund",
+   "name": "Sidney Crosby",
    "pos": "F",
-   "matchup": "CGY @ OTT",
-   "model": 0.1941,
-   "market": 0.1711,
-   "blend": 0.1827,
-   "best": 475,
+   "matchup": "PIT @ STL",
+   "model": 0.3229,
+   "market": 0.2537,
+   "blend": 0.2922,
+   "best": 235,
    "book": "draftkings",
-   "ev": 0.0505
+   "ev": -0.0211
   },
   {
-   "name": "Matt Coronato",
+   "name": "Cole Caufield",
    "pos": "F",
-   "matchup": "CGY @ OTT",
-   "model": 0.2453,
-   "market": 0.2197,
-   "blend": 0.2381,
-   "best": 330,
+   "matchup": "TBL @ MTL",
+   "model": 0.3486,
+   "market": 0.3654,
+   "blend": 0.3864,
+   "best": 150,
    "book": "draftkings",
-   "ev": 0.0238
+   "ev": -0.034
   }
  ]
 }
