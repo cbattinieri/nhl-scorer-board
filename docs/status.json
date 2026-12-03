@@ -1,5 +1,5 @@
 {
- "fp": "fd1d6796d57be4f9",
+ "fp": "9262804df9421799",
  "missed_slates": 2,
  "missed_games": 26,
  "coverage_window": 14,
@@ -52,16 +52,38 @@
  "skaters": 108,
  "priced": 98,
  "model_refreshed": "Dec 2, 6:54 PM ET",
- "model_age_min": 80.4,
+ "model_age_min": 85.1,
  "model_state": "fresh",
  "odds_refreshed": "Dec 2, 7:00 PM ET",
- "odds_age_min": 75.1,
+ "odds_age_min": 79.8,
  "odds_state": "fresh",
- "built": "Dec 2, 8:15 PM ET",
- "built_utc": "2026-12-03T01:15+00:00",
+ "built": "Dec 2, 8:19 PM ET",
+ "built_utc": "2026-12-03T01:19+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
- "top_book": "draftkings",
+ "top_book": "",
  "top": [
+  {
+   "name": "Ben Kindel",
+   "pos": "F",
+   "matchup": "PIT @ STL",
+   "model": 0.2732,
+   "market": 0.2061,
+   "blend": 0.2373,
+   "best": 360,
+   "book": "betmgm",
+   "ev": 0.0916
+  },
+  {
+   "name": "Brayden Point",
+   "pos": "F",
+   "matchup": "TBL @ MTL",
+   "model": 0.3481,
+   "market": 0.319,
+   "blend": 0.3516,
+   "best": 200,
+   "book": "circasports",
+   "ev": 0.0548
+  },
   {
    "name": "Dylan Larkin",
    "pos": "F",
@@ -74,48 +96,26 @@
    "ev": 0.0346
   },
   {
-   "name": "Brayden Point",
-   "pos": "F",
-   "matchup": "TBL @ MTL",
-   "model": 0.3481,
-   "market": 0.319,
-   "blend": 0.3516,
-   "best": 185,
-   "book": "draftkings",
-   "ev": 0.0021
-  },
-  {
-   "name": "Vincent Trocheck",
+   "name": "Gabriel Vilardi",
    "pos": "F",
    "matchup": "WPG @ UTA",
-   "model": 0.3093,
-   "market": 0.2489,
-   "blend": 0.2836,
-   "best": 250,
-   "book": "draftkings",
-   "ev": -0.0074
+   "model": 0.3184,
+   "market": 0.2896,
+   "blend": 0.3183,
+   "best": 225,
+   "book": "circasports",
+   "ev": 0.0345
   },
   {
-   "name": "Jake Guentzel",
-   "pos": "F",
-   "matchup": "TBL @ MTL",
-   "model": 0.3654,
-   "market": 0.3746,
-   "blend": 0.3996,
-   "best": 145,
-   "book": "draftkings",
-   "ev": -0.021
-  },
-  {
-   "name": "Sidney Crosby",
+   "name": "Evgeni Malkin",
    "pos": "F",
    "matchup": "PIT @ STL",
-   "model": 0.3229,
-   "market": 0.2537,
-   "blend": 0.2922,
-   "best": 235,
-   "book": "draftkings",
-   "ev": -0.0211
+   "model": 0.2936,
+   "market": 0.2424,
+   "blend": 0.273,
+   "best": 275,
+   "book": "circasports",
+   "ev": 0.0238
   }
  ]
 }
