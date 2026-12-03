@@ -1,5 +1,5 @@
 {
- "fp": "12ceb356f3c83e16",
+ "fp": "2fe663079d998bd2",
  "missed_slates": 2,
  "missed_games": 26,
  "coverage_window": 14,
@@ -50,15 +50,15 @@
  "slate_date": "2026-12-03",
  "games": 12,
  "skaters": 432,
- "priced": 206,
+ "priced": 406,
  "model_refreshed": "Dec 3, 9:04 AM ET",
- "model_age_min": 550.9,
+ "model_age_min": 565.9,
  "model_state": "aging",
- "odds_refreshed": "Dec 3, 6:15 PM ET",
+ "odds_refreshed": "Dec 3, 6:30 PM ET",
  "odds_age_min": 0.1,
  "odds_state": "fresh",
- "built": "Dec 3, 6:15 PM ET",
- "built_utc": "2026-12-03T23:15+00:00",
+ "built": "Dec 3, 6:30 PM ET",
+ "built_utc": "2026-12-03T23:30+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "",
  "top": [
@@ -107,15 +107,15 @@
    "ev": 0.0872
   },
   {
-   "name": "Matthew Knies",
+   "name": "Alex Laferriere",
    "pos": "F",
-   "matchup": "CBJ @ CAR",
-   "model": 0.2511,
-   "market": 0.2395,
-   "blend": 0.2538,
-   "best": 325,
+   "matchup": "MIN @ LAK",
+   "model": 0.3117,
+   "market": 0.2539,
+   "blend": 0.2878,
+   "best": 275,
    "book": "circasports",
-   "ev": 0.0787
+   "ev": 0.0793
   }
  ]
 }
