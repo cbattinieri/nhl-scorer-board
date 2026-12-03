@@ -22,7 +22,8 @@ ET = zoneinfo.ZoneInfo("America/New_York")
 URL = "https://cbattinieri.github.io/nhl-scorer-board/"
 STATUS = pathlib.Path("docs/status.json")
 BOOK_NAMES = {"draftkings": "DraftKings", "fanduel": "FanDuel", "betmgm": "BetMGM",
-              "betrivers": "BetRivers", "bovada": "Bovada"}
+              "betrivers": "BetRivers", "bovada": "Bovada", "fanatics": "Fanatics",
+              "williamhill_us": "Caesars", "circasports": "Circa"}
 
 CSS = """
 body{margin:0;background:#F5F7F9;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:#0C1821}
@@ -126,7 +127,11 @@ def main() -> None:
             f'{html.escape(t.get("matchup") or "")}</span></td>'
             f'<td>{t["model"] * 100:.1f}%</td>'
             f'<td>{t["market"] * 100:.1f}%</td>'
-            f'<td>{"+" if t["best"] > 0 else ""}{t["best"]}</td>'
+            f'<td>{"+" if t["best"] > 0 else ""}{t["best"]}'
+            + (f'<br><span style="color:#5B6B79;font-weight:400;font-size:11.5px">'
+               f'{html.escape(BOOK_NAMES.get(t.get("book") or "", t.get("book") or ""))}</span>'
+               if not s.get("top_book") and t.get("book") else "")
+            + '</td>'
             f'<td style="color:{"#2E7A5A" if t["ev"] > 0 else "#B5403A"};font-weight:600">'
             f'{t["ev"] * 100:+.0f}%</td></tr>'
             for t in top)
@@ -138,8 +143,10 @@ def main() -> None:
     parts.append(f'<a class="btn" href="{URL}">Open the full board</a>')
     parts.append(
         '<div class="ft">Research output, not betting advice. '
-        'Expected value is priced from a market-and-model blend at DraftKings&rsquo; '
-        'posted price.<br>'
+        'Expected value is priced from a market-and-model blend at '
+        + ('the best price across books' if not s.get("top_book")
+           else html.escape(BOOK_NAMES.get(s["top_book"], s["top_book"])) + '&rsquo; posted price')
+        + '.<br>'
         f'Sent {now.strftime("%b %d, %I:%M %p").replace(" 0", " ")} ET by the '
         'daily_email workflow.</div>')
 
