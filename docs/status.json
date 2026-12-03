@@ -1,5 +1,5 @@
 {
- "fp": "e72054c4178f02e3",
+ "fp": "54d3816632fe0f93",
  "missed_slates": 2,
  "missed_games": 26,
  "coverage_window": 14,
@@ -47,75 +47,19 @@
    "odds": false
   }
  ],
- "slate_date": "2026-12-02",
- "games": 3,
- "skaters": 108,
- "priced": 98,
- "model_refreshed": "Dec 2, 6:54 PM ET",
- "model_age_min": 669.5,
- "model_state": "aging",
+ "slate_date": "2026-12-03",
+ "games": 12,
+ "skaters": 432,
+ "priced": 0,
+ "model_refreshed": "Dec 3, 9:04 AM ET",
+ "model_age_min": 0.3,
+ "model_state": "fresh",
  "odds_refreshed": "Dec 2, 7:00 PM ET",
- "odds_age_min": 664.2,
+ "odds_age_min": 844.5,
  "odds_state": "aging",
- "built": "Dec 3, 6:04 AM ET",
- "built_utc": "2026-12-03T11:04+00:00",
+ "built": "Dec 3, 9:04 AM ET",
+ "built_utc": "2026-12-03T14:04+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "",
- "top": [
-  {
-   "name": "Ben Kindel",
-   "pos": "F",
-   "matchup": "PIT @ STL",
-   "model": 0.2732,
-   "market": 0.2061,
-   "blend": 0.2371,
-   "best": 360,
-   "book": "betmgm",
-   "ev": 0.0907
-  },
-  {
-   "name": "Brayden Point",
-   "pos": "F",
-   "matchup": "TBL @ MTL",
-   "model": 0.3481,
-   "market": 0.319,
-   "blend": 0.3503,
-   "best": 200,
-   "book": "circasports",
-   "ev": 0.0509
-  },
-  {
-   "name": "Gabriel Vilardi",
-   "pos": "F",
-   "matchup": "WPG @ UTA",
-   "model": 0.3184,
-   "market": 0.2896,
-   "blend": 0.317,
-   "best": 225,
-   "book": "circasports",
-   "ev": 0.0302
-  },
-  {
-   "name": "Dylan Larkin",
-   "pos": "F",
-   "matchup": "TBL @ MTL",
-   "model": 0.3292,
-   "market": 0.312,
-   "blend": 0.3377,
-   "best": 205,
-   "book": "draftkings",
-   "ev": 0.03
-  },
-  {
-   "name": "Evgeni Malkin",
-   "pos": "F",
-   "matchup": "PIT @ STL",
-   "model": 0.2936,
-   "market": 0.2424,
-   "blend": 0.2723,
-   "best": 275,
-   "book": "circasports",
-   "ev": 0.0211
-  }
- ]
+ "top": []
 }
