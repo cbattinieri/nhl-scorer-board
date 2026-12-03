@@ -1,5 +1,5 @@
 {
- "fp": "6f3b540b8bfb7387",
+ "fp": "12ceb356f3c83e16",
  "missed_slates": 2,
  "missed_games": 26,
  "coverage_window": 14,
@@ -50,15 +50,15 @@
  "slate_date": "2026-12-03",
  "games": 12,
  "skaters": 432,
- "priced": 172,
+ "priced": 206,
  "model_refreshed": "Dec 3, 9:04 AM ET",
- "model_age_min": 521.0,
+ "model_age_min": 550.9,
  "model_state": "aging",
- "odds_refreshed": "Dec 3, 5:45 PM ET",
+ "odds_refreshed": "Dec 3, 6:15 PM ET",
  "odds_age_min": 0.1,
  "odds_state": "fresh",
- "built": "Dec 3, 5:45 PM ET",
- "built_utc": "2026-12-03T22:45+00:00",
+ "built": "Dec 3, 6:15 PM ET",
+ "built_utc": "2026-12-03T23:15+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "",
  "top": [
@@ -85,6 +85,17 @@
    "ev": 0.1238
   },
   {
+   "name": "Porter Martone",
+   "pos": "F",
+   "matchup": "NYI @ PHI",
+   "model": 0.2568,
+   "market": 0.2007,
+   "blend": 0.2271,
+   "best": 390,
+   "book": "betmgm",
+   "ev": 0.1128
+  },
+  {
    "name": "John Tavares",
    "pos": "F",
    "matchup": "FLA @ TOR",
@@ -105,17 +116,6 @@
    "best": 325,
    "book": "circasports",
    "ev": 0.0787
-  },
-  {
-   "name": "Zach Werenski",
-   "pos": "D",
-   "matchup": "CBJ @ CAR",
-   "model": 0.2092,
-   "market": 0.1923,
-   "blend": 0.2031,
-   "best": 430,
-   "book": "betrivers",
-   "ev": 0.0764
   }
  ]
 }
