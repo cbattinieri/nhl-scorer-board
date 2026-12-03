@@ -1,5 +1,5 @@
 {
- "fp": "d06573b97a0d84f6",
+ "fp": "dbf7b3d9220b913f",
  "missed_slates": 2,
  "missed_games": 26,
  "coverage_window": 14,
@@ -50,15 +50,15 @@
  "slate_date": "2026-12-02",
  "games": 3,
  "skaters": 108,
- "priced": 64,
+ "priced": 98,
  "model_refreshed": "Dec 2, 6:54 PM ET",
- "model_age_min": 3.1,
+ "model_age_min": 5.4,
  "model_state": "fresh",
- "odds_refreshed": "Dec 2, 6:45 PM ET",
- "odds_age_min": 12.8,
+ "odds_refreshed": "Dec 2, 7:00 PM ET",
+ "odds_age_min": 0.1,
  "odds_state": "fresh",
- "built": "Dec 2, 6:57 PM ET",
- "built_utc": "2026-12-02T23:57+00:00",
+ "built": "Dec 2, 7:00 PM ET",
+ "built_utc": "2026-12-03T00:00+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "draftkings",
  "top": [
@@ -85,6 +85,17 @@
    "ev": 0.0021
   },
   {
+   "name": "Vincent Trocheck",
+   "pos": "F",
+   "matchup": "WPG @ UTA",
+   "model": 0.3093,
+   "market": 0.2489,
+   "blend": 0.2836,
+   "best": 250,
+   "book": "draftkings",
+   "ev": -0.0074
+  },
+  {
    "name": "Jake Guentzel",
    "pos": "F",
    "matchup": "TBL @ MTL",
@@ -105,17 +116,6 @@
    "best": 235,
    "book": "draftkings",
    "ev": -0.0211
-  },
-  {
-   "name": "Cole Caufield",
-   "pos": "F",
-   "matchup": "TBL @ MTL",
-   "model": 0.3486,
-   "market": 0.3654,
-   "blend": 0.3864,
-   "best": 150,
-   "book": "draftkings",
-   "ev": -0.034
   }
  ]
 }
