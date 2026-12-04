@@ -1,5 +1,5 @@
 {
- "fp": "bf1b05f5f1f2bc91",
+ "fp": "0ba4b66492ce369f",
  "missed_slates": 1,
  "missed_games": 14,
  "coverage_window": 14,
@@ -50,15 +50,15 @@
  "slate_date": "2026-12-04",
  "games": 4,
  "skaters": 144,
- "priced": 35,
+ "priced": 129,
  "model_refreshed": "Dec 4, 9:04 AM ET",
- "model_age_min": 521.0,
+ "model_age_min": 566.2,
  "model_state": "aging",
- "odds_refreshed": "Dec 4, 5:45 PM ET",
+ "odds_refreshed": "Dec 4, 6:30 PM ET",
  "odds_age_min": 0.1,
  "odds_state": "fresh",
- "built": "Dec 4, 5:45 PM ET",
- "built_utc": "2026-12-04T22:45+00:00",
+ "built": "Dec 4, 6:30 PM ET",
+ "built_utc": "2026-12-04T23:30+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "",
  "top": [
@@ -74,6 +74,39 @@
    "ev": -0.0035
   },
   {
+   "name": "Brock Boeser",
+   "pos": "F",
+   "matchup": "BUF @ VAN",
+   "model": 0.3087,
+   "market": 0.2743,
+   "blend": 0.3019,
+   "best": 225,
+   "book": "betmgm",
+   "ev": -0.0188
+  },
+  {
+   "name": "Beckett Sennecke",
+   "pos": "F",
+   "matchup": "SEA @ ANA",
+   "model": 0.3877,
+   "market": 0.3147,
+   "blend": 0.3625,
+   "best": 170,
+   "book": "betrivers",
+   "ev": -0.0212
+  },
+  {
+   "name": "Frank Nazar",
+   "pos": "F",
+   "matchup": "CHI @ STL",
+   "model": 0.2429,
+   "market": 0.2563,
+   "blend": 0.2625,
+   "best": 270,
+   "book": "betmgm",
+   "ev": -0.0287
+  },
+  {
    "name": "Michael Misa",
    "pos": "F",
    "matchup": "SJS @ NYI",
@@ -83,39 +116,6 @@
    "best": 450,
    "book": "betrivers",
    "ev": -0.0337
-  },
-  {
-   "name": "Macklin Celebrini",
-   "pos": "F",
-   "matchup": "SJS @ NYI",
-   "model": 0.3506,
-   "market": 0.3575,
-   "blend": 0.3791,
-   "best": 140,
-   "book": "betrivers",
-   "ev": -0.0902
-  },
-  {
-   "name": "Collin Graf",
-   "pos": "F",
-   "matchup": "SJS @ NYI",
-   "model": 0.1768,
-   "market": 0.1467,
-   "blend": 0.1576,
-   "best": 460,
-   "book": "fanduel",
-   "ev": -0.1174
-  },
-  {
-   "name": "Will Smith",
-   "pos": "F",
-   "matchup": "SJS @ NYI",
-   "model": 0.24,
-   "market": 0.2275,
-   "blend": 0.2407,
-   "best": 260,
-   "book": "draftkings",
-   "ev": -0.1335
   }
  ]
 }
