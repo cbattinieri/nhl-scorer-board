@@ -1,5 +1,5 @@
 {
- "fp": "01ebb6e0a0dcbad3",
+ "fp": "d4482a698b9eac62",
  "missed_slates": 1,
  "missed_games": 14,
  "coverage_window": 14,
@@ -47,75 +47,19 @@
    "odds": false
   }
  ],
- "slate_date": "2026-12-03",
- "games": 12,
- "skaters": 432,
- "priced": 406,
- "model_refreshed": "Dec 3, 9:04 AM ET",
- "model_age_min": 1260.1,
- "model_state": "aging",
+ "slate_date": "2026-12-04",
+ "games": 4,
+ "skaters": 144,
+ "priced": 0,
+ "model_refreshed": "Dec 4, 9:04 AM ET",
+ "model_age_min": 0.3,
+ "model_state": "fresh",
  "odds_refreshed": "Dec 3, 6:30 PM ET",
- "odds_age_min": 694.3,
+ "odds_age_min": 874.4,
  "odds_state": "aging",
- "built": "Dec 4, 6:04 AM ET",
- "built_utc": "2026-12-04T11:04+00:00",
+ "built": "Dec 4, 9:04 AM ET",
+ "built_utc": "2026-12-04T14:04+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "",
- "top": [
-  {
-   "name": "Charlie Coyle",
-   "pos": "F",
-   "matchup": "CBJ @ CAR",
-   "model": 0.2209,
-   "market": 0.2053,
-   "blend": 0.217,
-   "best": 425,
-   "book": "circasports",
-   "ev": 0.1392
-  },
-  {
-   "name": "Valeri Nichushkin",
-   "pos": "F",
-   "matchup": "CBJ @ CAR",
-   "model": 0.227,
-   "market": 0.1628,
-   "blend": 0.1873,
-   "best": 500,
-   "book": "draftkings",
-   "ev": 0.1238
-  },
-  {
-   "name": "Porter Martone",
-   "pos": "F",
-   "matchup": "NYI @ PHI",
-   "model": 0.2568,
-   "market": 0.2007,
-   "blend": 0.2271,
-   "best": 390,
-   "book": "betmgm",
-   "ev": 0.1128
-  },
-  {
-   "name": "John Tavares",
-   "pos": "F",
-   "matchup": "FLA @ TOR",
-   "model": 0.3065,
-   "market": 0.2354,
-   "blend": 0.2718,
-   "best": 300,
-   "book": "circasports",
-   "ev": 0.0872
-  },
-  {
-   "name": "Alex Laferriere",
-   "pos": "F",
-   "matchup": "MIN @ LAK",
-   "model": 0.3117,
-   "market": 0.2539,
-   "blend": 0.2878,
-   "best": 275,
-   "book": "circasports",
-   "ev": 0.0793
-  }
- ]
+ "top": []
 }
