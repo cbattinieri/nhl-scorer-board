@@ -1,5 +1,5 @@
 {
- "fp": "fda8130459815a2e",
+ "fp": "3e2eb723625c4646",
  "missed_slates": 1,
  "missed_games": 14,
  "coverage_window": 14,
@@ -47,75 +47,19 @@
    "odds": false
   }
  ],
- "slate_date": "2026-12-04",
- "games": 4,
- "skaters": 144,
- "priced": 129,
- "model_refreshed": "Dec 4, 9:04 AM ET",
- "model_age_min": 1260.1,
- "model_state": "aging",
+ "slate_date": "2026-12-05",
+ "games": 12,
+ "skaters": 432,
+ "priced": 0,
+ "model_refreshed": "Dec 5, 9:04 AM ET",
+ "model_age_min": 0.3,
+ "model_state": "fresh",
  "odds_refreshed": "Dec 4, 6:30 PM ET",
- "odds_age_min": 694.0,
+ "odds_age_min": 874.2,
  "odds_state": "aging",
- "built": "Dec 5, 6:04 AM ET",
- "built_utc": "2026-12-05T11:04+00:00",
+ "built": "Dec 5, 9:04 AM ET",
+ "built_utc": "2026-12-05T14:04+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "",
- "top": [
-  {
-   "name": "Mason Marchment",
-   "pos": "F",
-   "matchup": "SJS @ NYI",
-   "model": 0.2278,
-   "market": 0.178,
-   "blend": 0.1993,
-   "best": 400,
-   "book": "betrivers",
-   "ev": -0.0035
-  },
-  {
-   "name": "Brock Boeser",
-   "pos": "F",
-   "matchup": "BUF @ VAN",
-   "model": 0.3087,
-   "market": 0.2743,
-   "blend": 0.3019,
-   "best": 225,
-   "book": "betmgm",
-   "ev": -0.0188
-  },
-  {
-   "name": "Beckett Sennecke",
-   "pos": "F",
-   "matchup": "SEA @ ANA",
-   "model": 0.3877,
-   "market": 0.3147,
-   "blend": 0.3625,
-   "best": 170,
-   "book": "betrivers",
-   "ev": -0.0212
-  },
-  {
-   "name": "Frank Nazar",
-   "pos": "F",
-   "matchup": "CHI @ STL",
-   "model": 0.2429,
-   "market": 0.2563,
-   "blend": 0.2625,
-   "best": 270,
-   "book": "betmgm",
-   "ev": -0.0287
-  },
-  {
-   "name": "Michael Misa",
-   "pos": "F",
-   "matchup": "SJS @ NYI",
-   "model": 0.2079,
-   "market": 0.1563,
-   "blend": 0.1757,
-   "best": 450,
-   "book": "betrivers",
-   "ev": -0.0337
-  }
- ]
+ "top": []
 }
