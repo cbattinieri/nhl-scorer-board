@@ -1,5 +1,5 @@
 {
- "fp": "8e2ab53d06d9e672",
+ "fp": "205e7be30e7fd278",
  "missed_slates": 0,
  "missed_games": 0,
  "coverage_window": 14,
@@ -47,75 +47,19 @@
    "odds": false
   }
  ],
- "slate_date": "2026-12-06",
- "games": 6,
- "skaters": 216,
- "priced": 200,
- "model_refreshed": "Dec 6, 9:04 AM ET",
- "model_age_min": 1260.2,
- "model_state": "aging",
+ "slate_date": "2026-12-07",
+ "games": 4,
+ "skaters": 144,
+ "priced": 0,
+ "model_refreshed": "Dec 7, 9:04 AM ET",
+ "model_age_min": 0.3,
+ "model_state": "fresh",
  "odds_refreshed": "Dec 6, 2:30 PM ET",
- "odds_age_min": 934.2,
+ "odds_age_min": 1114.4,
  "odds_state": "aging",
- "built": "Dec 7, 6:04 AM ET",
- "built_utc": "2026-12-07T11:04+00:00",
+ "built": "Dec 7, 9:04 AM ET",
+ "built_utc": "2026-12-07T14:04+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "",
- "top": [
-  {
-   "name": "Filip Forsberg",
-   "pos": "F",
-   "matchup": "NSH @ STL",
-   "model": 0.3645,
-   "market": 0.3043,
-   "blend": 0.3458,
-   "best": 225,
-   "book": "betrivers",
-   "ev": 0.1239
-  },
-  {
-   "name": "Steven Stamkos",
-   "pos": "F",
-   "matchup": "NSH @ STL",
-   "model": 0.3322,
-   "market": 0.3569,
-   "blend": 0.3712,
-   "best": 190,
-   "book": "betrivers",
-   "ev": 0.0765
-  },
-  {
-   "name": "Jonathan Marchessault",
-   "pos": "F",
-   "matchup": "NSH @ STL",
-   "model": 0.2623,
-   "market": 0.1856,
-   "blend": 0.2174,
-   "best": 390,
-   "book": "fanatics",
-   "ev": 0.0653
-  },
-  {
-   "name": "Roman Josi",
-   "pos": "D",
-   "matchup": "NSH @ STL",
-   "model": 0.2037,
-   "market": 0.1484,
-   "blend": 0.1682,
-   "best": 525,
-   "book": "fanatics",
-   "ev": 0.0512
-  },
-  {
-   "name": "Stephen Halliday",
-   "pos": "F",
-   "matchup": "OTT @ MTL",
-   "model": 0.1785,
-   "market": 0.1486,
-   "blend": 0.1596,
-   "best": 550,
-   "book": "draftkings",
-   "ev": 0.0374
-  }
- ]
+ "top": []
 }
