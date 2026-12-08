@@ -1,5 +1,5 @@
 {
- "fp": "0b8c5b4d28768649",
+ "fp": "0e6913fd20aaa88a",
  "missed_slates": 0,
  "missed_games": 0,
  "coverage_window": 14,
@@ -50,16 +50,72 @@
  "slate_date": "2026-12-08",
  "games": 10,
  "skaters": 360,
- "priced": 0,
+ "priced": 173,
  "model_refreshed": "Dec 8, 9:04 AM ET",
- "model_age_min": 30.7,
- "model_state": "fresh",
- "odds_refreshed": "Dec 8, 9:35 AM ET",
+ "model_age_min": 520.8,
+ "model_state": "aging",
+ "odds_refreshed": "Dec 8, 5:45 PM ET",
  "odds_age_min": 0.1,
  "odds_state": "fresh",
- "built": "Dec 8, 9:35 AM ET",
- "built_utc": "2026-12-08T14:35+00:00",
+ "built": "Dec 8, 5:45 PM ET",
+ "built_utc": "2026-12-08T22:45+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "",
- "top": []
+ "top": [
+  {
+   "name": "William Carrier",
+   "pos": "F",
+   "matchup": "NYR @ CAR",
+   "model": 0.1657,
+   "market": 0.1654,
+   "blend": 0.1668,
+   "best": 550,
+   "book": "draftkings",
+   "ev": 0.0842
+  },
+  {
+   "name": "Will Cuylle",
+   "pos": "F",
+   "matchup": "NYR @ CAR",
+   "model": 0.2033,
+   "market": 0.2244,
+   "blend": 0.2235,
+   "best": 385,
+   "book": "circasports",
+   "ev": 0.084
+  },
+  {
+   "name": "Carter Verhaeghe",
+   "pos": "F",
+   "matchup": "BOS @ FLA",
+   "model": 0.2967,
+   "market": 0.2395,
+   "blend": 0.2713,
+   "best": 290,
+   "book": "betmgm",
+   "ev": 0.0581
+  },
+  {
+   "name": "Porter Martone",
+   "pos": "F",
+   "matchup": "PHI @ WPG",
+   "model": 0.2496,
+   "market": 0.2257,
+   "blend": 0.2431,
+   "best": 333,
+   "book": "betmgm",
+   "ev": 0.0526
+  },
+  {
+   "name": "Travis Konecny",
+   "pos": "F",
+   "matchup": "PHI @ WPG",
+   "model": 0.2819,
+   "market": 0.2234,
+   "blend": 0.2535,
+   "best": 315,
+   "book": "circasports",
+   "ev": 0.052
+  }
+ ]
 }
