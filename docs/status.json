@@ -1,5 +1,5 @@
 {
- "fp": "d46a5233f3e36705",
+ "fp": "70e6371d564bb04c",
  "missed_slates": 0,
  "missed_games": 0,
  "coverage_window": 14,
@@ -50,15 +50,15 @@
  "slate_date": "2026-12-08",
  "games": 10,
  "skaters": 360,
- "priced": 207,
+ "priced": 340,
  "model_refreshed": "Dec 8, 9:04 AM ET",
- "model_age_min": 551.0,
+ "model_age_min": 566.0,
  "model_state": "aging",
- "odds_refreshed": "Dec 8, 6:15 PM ET",
+ "odds_refreshed": "Dec 8, 6:30 PM ET",
  "odds_age_min": 0.1,
  "odds_state": "fresh",
- "built": "Dec 8, 6:15 PM ET",
- "built_utc": "2026-12-08T23:15+00:00",
+ "built": "Dec 8, 6:30 PM ET",
+ "built_utc": "2026-12-08T23:30+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "",
  "top": [
@@ -85,37 +85,37 @@
    "ev": 0.084
   },
   {
-   "name": "Carter Verhaeghe",
+   "name": "Ryan Nugent-Hopkins",
    "pos": "F",
-   "matchup": "BOS @ FLA",
-   "model": 0.2967,
-   "market": 0.2395,
-   "blend": 0.2713,
-   "best": 290,
-   "book": "betmgm",
-   "ev": 0.0581
-  },
-  {
-   "name": "Porter Martone",
-   "pos": "F",
-   "matchup": "PHI @ WPG",
-   "model": 0.2496,
-   "market": 0.2257,
-   "blend": 0.2431,
-   "best": 333,
-   "book": "betmgm",
-   "ev": 0.0526
-  },
-  {
-   "name": "Travis Konecny",
-   "pos": "F",
-   "matchup": "PHI @ WPG",
-   "model": 0.2819,
-   "market": 0.2234,
-   "blend": 0.2535,
-   "best": 315,
+   "matchup": "EDM @ MIN",
+   "model": 0.2403,
+   "market": 0.207,
+   "blend": 0.2257,
+   "best": 375,
    "book": "circasports",
-   "ev": 0.052
+   "ev": 0.0721
+  },
+  {
+   "name": "Connor McDavid",
+   "pos": "F",
+   "matchup": "EDM @ MIN",
+   "model": 0.4225,
+   "market": 0.3617,
+   "blend": 0.4107,
+   "best": 160,
+   "book": "circasports",
+   "ev": 0.0678
+  },
+  {
+   "name": "Leon Draisaitl",
+   "pos": "F",
+   "matchup": "EDM @ MIN",
+   "model": 0.4839,
+   "market": 0.4264,
+   "blend": 0.4816,
+   "best": 120,
+   "book": "circasports",
+   "ev": 0.0595
   }
  ]
 }
