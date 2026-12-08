@@ -1,5 +1,5 @@
 {
- "fp": "c4672c74deeb59ea",
+ "fp": "91ef3d947b569355",
  "missed_slates": 0,
  "missed_games": 0,
  "coverage_window": 14,
@@ -47,75 +47,19 @@
    "odds": false
   }
  ],
- "slate_date": "2026-12-07",
- "games": 4,
- "skaters": 144,
- "priced": 132,
- "model_refreshed": "Dec 7, 9:04 AM ET",
- "model_age_min": 1260.0,
- "model_state": "aging",
+ "slate_date": "2026-12-08",
+ "games": 10,
+ "skaters": 360,
+ "priced": 0,
+ "model_refreshed": "Dec 8, 9:04 AM ET",
+ "model_age_min": 0.4,
+ "model_state": "fresh",
  "odds_refreshed": "Dec 7, 12:30 PM ET",
- "odds_age_min": 1054.0,
+ "odds_age_min": 1234.6,
  "odds_state": "aging",
- "built": "Dec 8, 6:04 AM ET",
- "built_utc": "2026-12-08T11:04+00:00",
+ "built": "Dec 8, 9:04 AM ET",
+ "built_utc": "2026-12-08T14:04+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "",
- "top": [
-  {
-   "name": "Valeri Nichushkin",
-   "pos": "F",
-   "matchup": "CBJ @ TBL",
-   "model": 0.242,
-   "market": 0.2004,
-   "blend": 0.2215,
-   "best": 400,
-   "book": "fanduel",
-   "ev": 0.1075
-  },
-  {
-   "name": "Ilya Mikheyev",
-   "pos": "F",
-   "matchup": "CBJ @ TBL",
-   "model": 0.1799,
-   "market": 0.1792,
-   "blend": 0.1822,
-   "best": 500,
-   "book": "draftkings",
-   "ev": 0.0932
-  },
-  {
-   "name": "Charlie Coyle",
-   "pos": "F",
-   "matchup": "CBJ @ TBL",
-   "model": 0.247,
-   "market": 0.2236,
-   "blend": 0.2406,
-   "best": 335,
-   "book": "betrivers",
-   "ev": 0.0466
-  },
-  {
-   "name": "Zach Werenski",
-   "pos": "D",
-   "matchup": "CBJ @ TBL",
-   "model": 0.2341,
-   "market": 0.2032,
-   "blend": 0.2206,
-   "best": 370,
-   "book": "draftkings",
-   "ev": 0.0368
-  },
-  {
-   "name": "Adam Fantilli",
-   "pos": "F",
-   "matchup": "CBJ @ TBL",
-   "model": 0.2709,
-   "market": 0.2493,
-   "blend": 0.2688,
-   "best": 285,
-   "book": "draftkings",
-   "ev": 0.0349
-  }
- ]
+ "top": []
 }
