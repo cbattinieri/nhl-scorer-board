@@ -1,5 +1,5 @@
 {
- "fp": "4b17b98284407178",
+ "fp": "d4fda2359cb12c16",
  "missed_slates": 0,
  "missed_games": 0,
  "coverage_window": 14,
@@ -47,75 +47,19 @@
    "odds": false
   }
  ],
- "slate_date": "2026-12-08",
- "games": 10,
- "skaters": 360,
- "priced": 340,
- "model_refreshed": "Dec 8, 9:04 AM ET",
- "model_age_min": 1260.1,
- "model_state": "aging",
+ "slate_date": "2026-12-09",
+ "games": 3,
+ "skaters": 108,
+ "priced": 0,
+ "model_refreshed": "Dec 9, 9:04 AM ET",
+ "model_age_min": 0.3,
+ "model_state": "fresh",
  "odds_refreshed": "Dec 8, 6:30 PM ET",
- "odds_age_min": 694.2,
+ "odds_age_min": 874.1,
  "odds_state": "aging",
- "built": "Dec 9, 6:04 AM ET",
- "built_utc": "2026-12-09T11:04+00:00",
+ "built": "Dec 9, 9:04 AM ET",
+ "built_utc": "2026-12-09T14:04+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "",
- "top": [
-  {
-   "name": "William Carrier",
-   "pos": "F",
-   "matchup": "NYR @ CAR",
-   "model": 0.1657,
-   "market": 0.1654,
-   "blend": 0.1668,
-   "best": 550,
-   "book": "draftkings",
-   "ev": 0.0842
-  },
-  {
-   "name": "Will Cuylle",
-   "pos": "F",
-   "matchup": "NYR @ CAR",
-   "model": 0.2033,
-   "market": 0.2244,
-   "blend": 0.2235,
-   "best": 385,
-   "book": "circasports",
-   "ev": 0.084
-  },
-  {
-   "name": "Ryan Nugent-Hopkins",
-   "pos": "F",
-   "matchup": "EDM @ MIN",
-   "model": 0.2403,
-   "market": 0.207,
-   "blend": 0.2257,
-   "best": 375,
-   "book": "circasports",
-   "ev": 0.0721
-  },
-  {
-   "name": "Connor McDavid",
-   "pos": "F",
-   "matchup": "EDM @ MIN",
-   "model": 0.4225,
-   "market": 0.3617,
-   "blend": 0.4107,
-   "best": 160,
-   "book": "circasports",
-   "ev": 0.0678
-  },
-  {
-   "name": "Leon Draisaitl",
-   "pos": "F",
-   "matchup": "EDM @ MIN",
-   "model": 0.4839,
-   "market": 0.4264,
-   "blend": 0.4816,
-   "best": 120,
-   "book": "circasports",
-   "ev": 0.0595
-  }
- ]
+ "top": []
 }
