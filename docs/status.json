@@ -1,5 +1,5 @@
 {
- "fp": "28bbf438ac9984ee",
+ "fp": "fd60eb6e389f56d9",
  "missed_slates": 0,
  "missed_games": 0,
  "coverage_window": 14,
@@ -50,15 +50,15 @@
  "slate_date": "2026-12-09",
  "games": 3,
  "skaters": 108,
- "priced": 32,
+ "priced": 67,
  "model_refreshed": "Dec 9, 9:04 AM ET",
- "model_age_min": 520.9,
+ "model_age_min": 551.0,
  "model_state": "aging",
- "odds_refreshed": "Dec 9, 5:45 PM ET",
+ "odds_refreshed": "Dec 9, 6:15 PM ET",
  "odds_age_min": 0.1,
  "odds_state": "fresh",
- "built": "Dec 9, 5:45 PM ET",
- "built_utc": "2026-12-09T22:45+00:00",
+ "built": "Dec 9, 6:15 PM ET",
+ "built_utc": "2026-12-09T23:15+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "",
  "top": [
@@ -74,48 +74,48 @@
    "ev": 0.0858
   },
   {
-   "name": "Alex DeBrincat",
+   "name": "Tyler Seguin",
    "pos": "F",
-   "matchup": "DET @ NJD",
-   "model": 0.288,
-   "market": 0.3132,
-   "blend": 0.3217,
-   "best": 220,
+   "matchup": "TOR @ DAL",
+   "model": 0.2305,
+   "market": 0.2153,
+   "blend": 0.228,
+   "best": 375,
    "book": "circasports",
-   "ev": 0.0294
+   "ev": 0.083
   },
   {
-   "name": "Timo Meier",
+   "name": "Auston Matthews",
    "pos": "F",
-   "matchup": "DET @ NJD",
-   "model": 0.3253,
-   "market": 0.3197,
-   "blend": 0.3417,
-   "best": 200,
-   "book": "fanduel",
-   "ev": 0.0251
-  },
-  {
-   "name": "Emmitt Finnie",
-   "pos": "F",
-   "matchup": "DET @ NJD",
-   "model": 0.2118,
-   "market": 0.2311,
-   "blend": 0.2318,
-   "best": 335,
+   "matchup": "TOR @ DAL",
+   "model": 0.4119,
+   "market": 0.3525,
+   "blend": 0.3999,
+   "best": 170,
    "book": "circasports",
-   "ev": 0.0083
+   "ev": 0.0797
   },
   {
-   "name": "Nico Hischier",
+   "name": "John Tavares",
    "pos": "F",
-   "matchup": "DET @ NJD",
-   "model": 0.3031,
-   "market": 0.3299,
-   "blend": 0.3399,
-   "best": 195,
-   "book": "betmgm",
-   "ev": 0.0027
+   "matchup": "TOR @ DAL",
+   "model": 0.2876,
+   "market": 0.2409,
+   "blend": 0.269,
+   "best": 295,
+   "book": "circasports",
+   "ev": 0.0626
+  },
+  {
+   "name": "William Nylander",
+   "pos": "F",
+   "matchup": "TOR @ DAL",
+   "model": 0.2795,
+   "market": 0.2639,
+   "blend": 0.2828,
+   "best": 275,
+   "book": "circasports",
+   "ev": 0.0605
   }
  ]
 }
