@@ -1,5 +1,5 @@
 {
- "fp": "815108e4e7973eee",
+ "fp": "28bbf438ac9984ee",
  "missed_slates": 0,
  "missed_games": 0,
  "coverage_window": 14,
@@ -50,16 +50,72 @@
  "slate_date": "2026-12-09",
  "games": 3,
  "skaters": 108,
- "priced": 0,
+ "priced": 32,
  "model_refreshed": "Dec 9, 9:04 AM ET",
- "model_age_min": 31.3,
- "model_state": "fresh",
- "odds_refreshed": "Dec 9, 9:35 AM ET",
+ "model_age_min": 520.9,
+ "model_state": "aging",
+ "odds_refreshed": "Dec 9, 5:45 PM ET",
  "odds_age_min": 0.1,
  "odds_state": "fresh",
- "built": "Dec 9, 9:35 AM ET",
- "built_utc": "2026-12-09T14:35+00:00",
+ "built": "Dec 9, 5:45 PM ET",
+ "built_utc": "2026-12-09T22:45+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "",
- "top": []
+ "top": [
+  {
+   "name": "Viktor Arvidsson",
+   "pos": "F",
+   "matchup": "DET @ NJD",
+   "model": 0.2531,
+   "market": 0.2727,
+   "blend": 0.2784,
+   "best": 290,
+   "book": "circasports",
+   "ev": 0.0858
+  },
+  {
+   "name": "Alex DeBrincat",
+   "pos": "F",
+   "matchup": "DET @ NJD",
+   "model": 0.288,
+   "market": 0.3132,
+   "blend": 0.3217,
+   "best": 220,
+   "book": "circasports",
+   "ev": 0.0294
+  },
+  {
+   "name": "Timo Meier",
+   "pos": "F",
+   "matchup": "DET @ NJD",
+   "model": 0.3253,
+   "market": 0.3197,
+   "blend": 0.3417,
+   "best": 200,
+   "book": "fanduel",
+   "ev": 0.0251
+  },
+  {
+   "name": "Emmitt Finnie",
+   "pos": "F",
+   "matchup": "DET @ NJD",
+   "model": 0.2118,
+   "market": 0.2311,
+   "blend": 0.2318,
+   "best": 335,
+   "book": "circasports",
+   "ev": 0.0083
+  },
+  {
+   "name": "Nico Hischier",
+   "pos": "F",
+   "matchup": "DET @ NJD",
+   "model": 0.3031,
+   "market": 0.3299,
+   "blend": 0.3399,
+   "best": 195,
+   "book": "betmgm",
+   "ev": 0.0027
+  }
+ ]
 }
