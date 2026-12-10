@@ -1,5 +1,5 @@
 {
- "fp": "08107ed690c5e1e4",
+ "fp": "d98566f8e03ecfce",
  "missed_slates": 0,
  "missed_games": 0,
  "coverage_window": 14,
@@ -47,75 +47,19 @@
    "odds": false
   }
  ],
- "slate_date": "2026-12-09",
- "games": 3,
- "skaters": 108,
- "priced": 101,
- "model_refreshed": "Dec 9, 9:04 AM ET",
- "model_age_min": 1260.0,
- "model_state": "aging",
+ "slate_date": "2026-12-10",
+ "games": 11,
+ "skaters": 396,
+ "priced": 0,
+ "model_refreshed": "Dec 10, 9:04 AM ET",
+ "model_age_min": 0.3,
+ "model_state": "fresh",
  "odds_refreshed": "Dec 9, 6:30 PM ET",
- "odds_age_min": 694.2,
+ "odds_age_min": 874.7,
  "odds_state": "aging",
- "built": "Dec 10, 6:04 AM ET",
- "built_utc": "2026-12-10T11:04+00:00",
+ "built": "Dec 10, 9:04 AM ET",
+ "built_utc": "2026-12-10T14:04+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "",
- "top": [
-  {
-   "name": "Viktor Arvidsson",
-   "pos": "F",
-   "matchup": "DET @ NJD",
-   "model": 0.2531,
-   "market": 0.2727,
-   "blend": 0.2784,
-   "best": 290,
-   "book": "circasports",
-   "ev": 0.0858
-  },
-  {
-   "name": "Tyler Seguin",
-   "pos": "F",
-   "matchup": "TOR @ DAL",
-   "model": 0.2305,
-   "market": 0.2153,
-   "blend": 0.228,
-   "best": 375,
-   "book": "circasports",
-   "ev": 0.083
-  },
-  {
-   "name": "Auston Matthews",
-   "pos": "F",
-   "matchup": "TOR @ DAL",
-   "model": 0.4119,
-   "market": 0.3525,
-   "blend": 0.3999,
-   "best": 170,
-   "book": "circasports",
-   "ev": 0.0797
-  },
-  {
-   "name": "John Tavares",
-   "pos": "F",
-   "matchup": "TOR @ DAL",
-   "model": 0.2876,
-   "market": 0.2409,
-   "blend": 0.269,
-   "best": 295,
-   "book": "circasports",
-   "ev": 0.0626
-  },
-  {
-   "name": "William Nylander",
-   "pos": "F",
-   "matchup": "TOR @ DAL",
-   "model": 0.2795,
-   "market": 0.2639,
-   "blend": 0.2828,
-   "best": 275,
-   "book": "circasports",
-   "ev": 0.0605
-  }
- ]
+ "top": []
 }
