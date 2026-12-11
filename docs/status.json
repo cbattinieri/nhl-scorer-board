@@ -1,5 +1,5 @@
 {
- "fp": "ad3fb5db08175c63",
+ "fp": "89b797761d99a3d0",
  "missed_slates": 0,
  "missed_games": 0,
  "coverage_window": 14,
@@ -50,18 +50,29 @@
  "slate_date": "2026-12-11",
  "games": 4,
  "skaters": 144,
- "priced": 95,
+ "priced": 128,
  "model_refreshed": "Dec 11, 9:04 AM ET",
- "model_age_min": 521.0,
+ "model_age_min": 566.0,
  "model_state": "aging",
- "odds_refreshed": "Dec 11, 5:45 PM ET",
+ "odds_refreshed": "Dec 11, 6:30 PM ET",
  "odds_age_min": 0.1,
  "odds_state": "fresh",
- "built": "Dec 11, 5:45 PM ET",
- "built_utc": "2026-12-11T22:45+00:00",
+ "built": "Dec 11, 6:30 PM ET",
+ "built_utc": "2026-12-11T23:30+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "",
  "top": [
+  {
+   "name": "Mason Marchment",
+   "pos": "F",
+   "matchup": "LAK @ SJS",
+   "model": 0.2263,
+   "market": 0.2097,
+   "blend": 0.2224,
+   "best": 390,
+   "book": "betmgm",
+   "ev": 0.0898
+  },
   {
    "name": "Bo Horvat",
    "pos": "F",
@@ -105,17 +116,6 @@
    "best": 230,
    "book": "betmgm",
    "ev": 0.0306
-  },
-  {
-   "name": "Matvei Gridin",
-   "pos": "F",
-   "matchup": "CGY @ PHI",
-   "model": 0.2054,
-   "market": 0.1983,
-   "blend": 0.206,
-   "best": 400,
-   "book": "betmgm",
-   "ev": 0.03
   }
  ]
 }
