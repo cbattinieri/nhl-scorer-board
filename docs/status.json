@@ -1,5 +1,5 @@
 {
- "fp": "2363ec9b0e5e3df8",
+ "fp": "13ef89a792f9c788",
  "missed_slates": 0,
  "missed_games": 0,
  "coverage_window": 14,
@@ -47,75 +47,19 @@
    "odds": false
   }
  ],
- "slate_date": "2026-12-10",
- "games": 11,
- "skaters": 396,
- "priced": 358,
- "model_refreshed": "Dec 10, 9:04 AM ET",
- "model_age_min": 1259.8,
- "model_state": "aging",
+ "slate_date": "2026-12-11",
+ "games": 4,
+ "skaters": 144,
+ "priced": 0,
+ "model_refreshed": "Dec 11, 9:04 AM ET",
+ "model_age_min": 0.3,
+ "model_state": "fresh",
  "odds_refreshed": "Dec 10, 6:30 PM ET",
- "odds_age_min": 694.2,
+ "odds_age_min": 874.4,
  "odds_state": "aging",
- "built": "Dec 11, 6:04 AM ET",
- "built_utc": "2026-12-11T11:04+00:00",
+ "built": "Dec 11, 9:04 AM ET",
+ "built_utc": "2026-12-11T14:04+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "",
- "top": [
-  {
-   "name": "Valeri Nichushkin",
-   "pos": "F",
-   "matchup": "MIN @ CBJ",
-   "model": 0.2493,
-   "market": 0.1955,
-   "blend": 0.2204,
-   "best": 400,
-   "book": "betrivers",
-   "ev": 0.102
-  },
-  {
-   "name": "Jack Eichel",
-   "pos": "F",
-   "matchup": "VGK @ OTT",
-   "model": 0.3516,
-   "market": 0.2862,
-   "blend": 0.3273,
-   "best": 230,
-   "book": "betmgm",
-   "ev": 0.0801
-  },
-  {
-   "name": "Tomas Hertl",
-   "pos": "F",
-   "matchup": "VGK @ OTT",
-   "model": 0.3057,
-   "market": 0.2515,
-   "blend": 0.2838,
-   "best": 280,
-   "book": "betrivers",
-   "ev": 0.0784
-  },
-  {
-   "name": "Beckett Sennecke",
-   "pos": "F",
-   "matchup": "ANA @ MTL",
-   "model": 0.3476,
-   "market": 0.284,
-   "blend": 0.3241,
-   "best": 230,
-   "book": "betmgm",
-   "ev": 0.0695
-  },
-  {
-   "name": "Carter Verhaeghe",
-   "pos": "F",
-   "matchup": "PIT @ FLA",
-   "model": 0.2911,
-   "market": 0.26,
-   "blend": 0.2845,
-   "best": 275,
-   "book": "betmgm",
-   "ev": 0.0669
-  }
- ]
+ "top": []
 }
