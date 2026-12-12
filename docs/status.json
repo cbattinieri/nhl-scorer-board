@@ -1,5 +1,5 @@
 {
- "fp": "8fc8a90cd072dcef",
+ "fp": "df54d96290478f07",
  "missed_slates": 0,
  "missed_games": 0,
  "coverage_window": 14,
@@ -50,16 +50,72 @@
  "slate_date": "2026-12-12",
  "games": 13,
  "skaters": 468,
- "priced": 0,
+ "priced": 64,
  "model_refreshed": "Dec 12, 9:04 AM ET",
- "model_age_min": 31.4,
+ "model_age_min": 161.0,
  "model_state": "fresh",
- "odds_refreshed": "Dec 12, 9:35 AM ET",
+ "odds_refreshed": "Dec 12, 11:45 AM ET",
  "odds_age_min": 0.1,
  "odds_state": "fresh",
- "built": "Dec 12, 9:35 AM ET",
- "built_utc": "2026-12-12T14:35+00:00",
+ "built": "Dec 12, 11:45 AM ET",
+ "built_utc": "2026-12-12T16:45+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "",
- "top": []
+ "top": [
+  {
+   "name": "Valeri Nichushkin",
+   "pos": "F",
+   "matchup": "MTL @ CBJ",
+   "model": 0.2736,
+   "market": 0.1908,
+   "blend": 0.2253,
+   "best": 380,
+   "book": "betrivers",
+   "ev": 0.0814
+  },
+  {
+   "name": "Dylan Larkin",
+   "pos": "F",
+   "matchup": "MTL @ CBJ",
+   "model": 0.3344,
+   "market": 0.2722,
+   "blend": 0.3102,
+   "best": 230,
+   "book": "draftkings",
+   "ev": 0.0237
+  },
+  {
+   "name": "Zach Werenski",
+   "pos": "D",
+   "matchup": "MTL @ CBJ",
+   "model": 0.2507,
+   "market": 0.2204,
+   "blend": 0.2397,
+   "best": 325,
+   "book": "betmgm",
+   "ev": 0.0187
+  },
+  {
+   "name": "Matthew Knies",
+   "pos": "F",
+   "matchup": "MTL @ CBJ",
+   "model": 0.2726,
+   "market": 0.2648,
+   "blend": 0.2807,
+   "best": 260,
+   "book": "circasports",
+   "ev": 0.0105
+  },
+  {
+   "name": "Morgan Geekie",
+   "pos": "F",
+   "matchup": "NJD @ BOS",
+   "model": 0.2766,
+   "market": 0.3223,
+   "blend": 0.3233,
+   "best": 210,
+   "book": "betmgm",
+   "ev": 0.0022
+  }
+ ]
 }
