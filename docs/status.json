@@ -1,5 +1,5 @@
 {
- "fp": "838923461b0cafa6",
+ "fp": "12f42f4a95781225",
  "missed_slates": 0,
  "missed_games": 0,
  "coverage_window": 14,
@@ -47,75 +47,19 @@
    "odds": false
   }
  ],
- "slate_date": "2026-12-11",
- "games": 4,
- "skaters": 144,
- "priced": 128,
- "model_refreshed": "Dec 11, 9:04 AM ET",
- "model_age_min": 1260.2,
- "model_state": "aging",
+ "slate_date": "2026-12-12",
+ "games": 13,
+ "skaters": 468,
+ "priced": 0,
+ "model_refreshed": "Dec 12, 9:04 AM ET",
+ "model_age_min": 0.3,
+ "model_state": "fresh",
  "odds_refreshed": "Dec 11, 6:30 PM ET",
- "odds_age_min": 694.3,
+ "odds_age_min": 874.4,
  "odds_state": "aging",
- "built": "Dec 12, 6:04 AM ET",
- "built_utc": "2026-12-12T11:04+00:00",
+ "built": "Dec 12, 9:04 AM ET",
+ "built_utc": "2026-12-12T14:04+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "",
- "top": [
-  {
-   "name": "Mason Marchment",
-   "pos": "F",
-   "matchup": "LAK @ SJS",
-   "model": 0.2263,
-   "market": 0.2097,
-   "blend": 0.2224,
-   "best": 390,
-   "book": "betmgm",
-   "ev": 0.0898
-  },
-  {
-   "name": "Bo Horvat",
-   "pos": "F",
-   "matchup": "NYI @ CAR",
-   "model": 0.2765,
-   "market": 0.2639,
-   "blend": 0.2816,
-   "best": 275,
-   "book": "betmgm",
-   "ev": 0.056
-  },
-  {
-   "name": "Tyson Foerster",
-   "pos": "F",
-   "matchup": "CGY @ PHI",
-   "model": 0.2694,
-   "market": 0.2455,
-   "blend": 0.2654,
-   "best": 290,
-   "book": "circasports",
-   "ev": 0.0351
-  },
-  {
-   "name": "Tye Kartye",
-   "pos": "F",
-   "matchup": "NYR @ DET",
-   "model": 0.2066,
-   "market": 0.2048,
-   "blend": 0.2111,
-   "best": 390,
-   "book": "circasports",
-   "ev": 0.0344
-  },
-  {
-   "name": "Mika Zibanejad",
-   "pos": "F",
-   "matchup": "NYR @ DET",
-   "model": 0.275,
-   "market": 0.3077,
-   "blend": 0.3123,
-   "best": 230,
-   "book": "betmgm",
-   "ev": 0.0306
-  }
- ]
+ "top": []
 }
