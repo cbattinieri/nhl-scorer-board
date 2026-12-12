@@ -1,5 +1,5 @@
 {
- "fp": "baf34167079dc386",
+ "fp": "367ba25923210369",
  "missed_slates": 0,
  "missed_games": 0,
  "coverage_window": 14,
@@ -52,13 +52,13 @@
  "skaters": 468,
  "priced": 431,
  "model_refreshed": "Dec 12, 9:04 AM ET",
- "model_age_min": 251.0,
- "model_state": "fresh",
+ "model_age_min": 401.0,
+ "model_state": "aging",
  "odds_refreshed": "Dec 12, 12:30 PM ET",
- "odds_age_min": 45.0,
+ "odds_age_min": 195.0,
  "odds_state": "fresh",
- "built": "Dec 12, 1:15 PM ET",
- "built_utc": "2026-12-12T18:15+00:00",
+ "built": "Dec 12, 3:45 PM ET",
+ "built_utc": "2026-12-12T20:45+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "",
  "top": [
@@ -92,7 +92,7 @@
    "market": 0.1908,
    "blend": 0.2253,
    "best": 380,
-   "book": "betrivers",
+   "book": "circasports",
    "ev": 0.0814
   },
   {
@@ -114,7 +114,7 @@
    "market": 0.4085,
    "blend": 0.4681,
    "best": 130,
-   "book": "draftkings",
+   "book": "fanduel",
    "ev": 0.0766
   }
  ]
