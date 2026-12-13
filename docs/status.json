@@ -1,5 +1,5 @@
 {
- "fp": "2d62978a93953f1c",
+ "fp": "bfddeba86781be80",
  "missed_slates": 0,
  "missed_games": 0,
  "coverage_window": 14,
@@ -50,18 +50,40 @@
  "slate_date": "2026-12-13",
  "games": 4,
  "skaters": 144,
- "priced": 30,
+ "priced": 130,
  "model_refreshed": "Dec 13, 9:04 AM ET",
- "model_age_min": 161.0,
+ "model_age_min": 206.4,
  "model_state": "fresh",
- "odds_refreshed": "Dec 13, 11:45 AM ET",
+ "odds_refreshed": "Dec 13, 12:30 PM ET",
  "odds_age_min": 0.1,
  "odds_state": "fresh",
- "built": "Dec 13, 11:45 AM ET",
- "built_utc": "2026-12-13T16:45+00:00",
+ "built": "Dec 13, 12:30 PM ET",
+ "built_utc": "2026-12-13T17:30+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "",
  "top": [
+  {
+   "name": "Valeri Nichushkin",
+   "pos": "F",
+   "matchup": "CBJ @ NYR",
+   "model": 0.2602,
+   "market": 0.1896,
+   "blend": 0.2197,
+   "best": 380,
+   "book": "circasports",
+   "ev": 0.0546
+  },
+  {
+   "name": "Adam Fantilli",
+   "pos": "F",
+   "matchup": "CBJ @ NYR",
+   "model": 0.273,
+   "market": 0.2612,
+   "blend": 0.2783,
+   "best": 275,
+   "book": "betmgm",
+   "ev": 0.0436
+  },
   {
    "name": "Taylor Hall",
    "pos": "F",
@@ -85,37 +107,15 @@
    "ev": 0.0374
   },
   {
-   "name": "Pavel Zacha",
+   "name": "Matthew Knies",
    "pos": "F",
-   "matchup": "BOS @ CAR",
-   "model": 0.2252,
-   "market": 0.2273,
-   "blend": 0.2346,
-   "best": 320,
-   "book": "betmgm",
-   "ev": -0.0147
-  },
-  {
-   "name": "Seth Jarvis",
-   "pos": "F",
-   "matchup": "BOS @ CAR",
-   "model": 0.3275,
-   "market": 0.2958,
-   "blend": 0.3251,
-   "best": 200,
-   "book": "draftkings",
-   "ev": -0.0247
-  },
-  {
-   "name": "Logan Stankoven",
-   "pos": "F",
-   "matchup": "BOS @ CAR",
-   "model": 0.2714,
-   "market": 0.2896,
-   "blend": 0.298,
-   "best": 225,
-   "book": "betrivers",
-   "ev": -0.0315
+   "matchup": "CBJ @ NYR",
+   "model": 0.2769,
+   "market": 0.2653,
+   "blend": 0.2828,
+   "best": 260,
+   "book": "circasports",
+   "ev": 0.0181
   }
  ]
 }
