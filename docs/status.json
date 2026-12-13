@@ -1,5 +1,5 @@
 {
- "fp": "5559c8362c7e9fed",
+ "fp": "dd32ec8c66d86142",
  "missed_slates": 0,
  "missed_games": 0,
  "coverage_window": 14,
@@ -47,75 +47,19 @@
    "odds": false
   }
  ],
- "slate_date": "2026-12-12",
- "games": 13,
- "skaters": 468,
- "priced": 431,
- "model_refreshed": "Dec 12, 9:04 AM ET",
- "model_age_min": 1260.2,
- "model_state": "aging",
+ "slate_date": "2026-12-13",
+ "games": 4,
+ "skaters": 144,
+ "priced": 0,
+ "model_refreshed": "Dec 13, 9:04 AM ET",
+ "model_age_min": 0.3,
+ "model_state": "fresh",
  "odds_refreshed": "Dec 12, 12:30 PM ET",
- "odds_age_min": 1054.3,
+ "odds_age_min": 1234.3,
  "odds_state": "aging",
- "built": "Dec 13, 6:04 AM ET",
- "built_utc": "2026-12-13T11:04+00:00",
+ "built": "Dec 13, 9:04 AM ET",
+ "built_utc": "2026-12-13T14:04+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "",
- "top": [
-  {
-   "name": "Connor McDavid",
-   "pos": "F",
-   "matchup": "EDM @ OTT",
-   "model": 0.4362,
-   "market": 0.3775,
-   "blend": 0.4277,
-   "best": 155,
-   "book": "fanduel",
-   "ev": 0.0906
-  },
-  {
-   "name": "Shane Pinto",
-   "pos": "F",
-   "matchup": "EDM @ OTT",
-   "model": 0.2823,
-   "market": 0.2659,
-   "blend": 0.2854,
-   "best": 280,
-   "book": "betmgm",
-   "ev": 0.0845
-  },
-  {
-   "name": "Valeri Nichushkin",
-   "pos": "F",
-   "matchup": "MTL @ CBJ",
-   "model": 0.2736,
-   "market": 0.1908,
-   "blend": 0.2253,
-   "best": 380,
-   "book": "circasports",
-   "ev": 0.0814
-  },
-  {
-   "name": "Bryan Rust",
-   "pos": "F",
-   "matchup": "PIT @ TBL",
-   "model": 0.2763,
-   "market": 0.2718,
-   "blend": 0.2873,
-   "best": 275,
-   "book": "betmgm",
-   "ev": 0.0774
-  },
-  {
-   "name": "Leon Draisaitl",
-   "pos": "F",
-   "matchup": "EDM @ OTT",
-   "model": 0.4821,
-   "market": 0.4085,
-   "blend": 0.4681,
-   "best": 130,
-   "book": "draftkings",
-   "ev": 0.0766
-  }
- ]
+ "top": []
 }
