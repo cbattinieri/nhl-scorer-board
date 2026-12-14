@@ -1,5 +1,5 @@
 {
- "fp": "7a7d8a3ceffec7c1",
+ "fp": "4b6af69347b16656",
  "missed_slates": 0,
  "missed_games": 0,
  "coverage_window": 14,
@@ -50,16 +50,72 @@
  "slate_date": "2026-12-14",
  "games": 5,
  "skaters": 180,
- "priced": 0,
+ "priced": 34,
  "model_refreshed": "Dec 14, 9:04 AM ET",
- "model_age_min": 31.3,
+ "model_age_min": 221.0,
  "model_state": "fresh",
- "odds_refreshed": "Dec 14, 9:35 AM ET",
+ "odds_refreshed": "Dec 14, 12:45 PM ET",
  "odds_age_min": 0.1,
  "odds_state": "fresh",
- "built": "Dec 14, 9:35 AM ET",
- "built_utc": "2026-12-14T14:35+00:00",
+ "built": "Dec 14, 12:45 PM ET",
+ "built_utc": "2026-12-14T17:45+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "",
- "top": []
+ "top": [
+  {
+   "name": "Tage Thompson",
+   "pos": "F",
+   "matchup": "BUF @ OTT",
+   "model": 0.4023,
+   "market": 0.3354,
+   "blend": 0.3835,
+   "best": 170,
+   "book": "circasports",
+   "ev": 0.0354
+  },
+  {
+   "name": "Josh Doan",
+   "pos": "F",
+   "matchup": "BUF @ OTT",
+   "model": 0.2473,
+   "market": 0.2143,
+   "blend": 0.2338,
+   "best": 340,
+   "book": "circasports",
+   "ev": 0.0287
+  },
+  {
+   "name": "Jiri Kulich",
+   "pos": "F",
+   "matchup": "BUF @ OTT",
+   "model": 0.2212,
+   "market": 0.1863,
+   "blend": 0.2032,
+   "best": 400,
+   "book": "betmgm",
+   "ev": 0.016
+  },
+  {
+   "name": "Jason Zucker",
+   "pos": "F",
+   "matchup": "BUF @ OTT",
+   "model": 0.2117,
+   "market": 0.1683,
+   "blend": 0.1862,
+   "best": 420,
+   "book": "fanduel",
+   "ev": -0.0318
+  },
+  {
+   "name": "Michael Amadio",
+   "pos": "F",
+   "matchup": "BUF @ OTT",
+   "model": 0.214,
+   "market": 0.2086,
+   "blend": 0.2167,
+   "best": 340,
+   "book": "fanduel",
+   "ev": -0.0465
+  }
+ ]
 }
