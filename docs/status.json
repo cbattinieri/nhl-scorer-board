@@ -1,5 +1,5 @@
 {
- "fp": "9458b6343c7b9cf0",
+ "fp": "3564c8decf23877f",
  "missed_slates": 0,
  "missed_games": 0,
  "coverage_window": 14,
@@ -50,15 +50,15 @@
  "slate_date": "2026-12-15",
  "games": 11,
  "skaters": 396,
- "priced": 162,
+ "priced": 196,
  "model_refreshed": "Dec 15, 9:04 AM ET",
- "model_age_min": 520.9,
+ "model_age_min": 550.9,
  "model_state": "aging",
- "odds_refreshed": "Dec 15, 5:45 PM ET",
+ "odds_refreshed": "Dec 15, 6:15 PM ET",
  "odds_age_min": 0.1,
  "odds_state": "fresh",
- "built": "Dec 15, 5:45 PM ET",
- "built_utc": "2026-12-15T22:45+00:00",
+ "built": "Dec 15, 6:15 PM ET",
+ "built_utc": "2026-12-15T23:15+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "",
  "top": [
@@ -107,15 +107,15 @@
    "ev": 0.0115
   },
   {
-   "name": "Seth Jarvis",
+   "name": "Alex Laferriere",
    "pos": "F",
-   "matchup": "CAR @ CBJ",
-   "model": 0.3145,
-   "market": 0.2706,
-   "blend": 0.3014,
+   "matchup": "LAK @ DET",
+   "model": 0.3221,
+   "market": 0.2688,
+   "blend": 0.303,
    "best": 230,
-   "book": "betmgm",
-   "ev": -0.0054
+   "book": "draftkings",
+   "ev": -0.0001
   }
  ]
 }
