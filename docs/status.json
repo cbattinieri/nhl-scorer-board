@@ -1,5 +1,5 @@
 {
- "fp": "7ac30892d3cb37a4",
+ "fp": "75469e90c8407b1a",
  "missed_slates": 0,
  "missed_games": 0,
  "coverage_window": 14,
@@ -47,75 +47,19 @@
    "odds": false
   }
  ],
- "slate_date": "2026-12-14",
- "games": 5,
- "skaters": 180,
- "priced": 168,
- "model_refreshed": "Dec 14, 9:04 AM ET",
- "model_age_min": 1260.1,
- "model_state": "aging",
+ "slate_date": "2026-12-15",
+ "games": 11,
+ "skaters": 396,
+ "priced": 0,
+ "model_refreshed": "Dec 15, 9:04 AM ET",
+ "model_age_min": 0.4,
+ "model_state": "fresh",
  "odds_refreshed": "Dec 14, 1:30 PM ET",
- "odds_age_min": 994.2,
+ "odds_age_min": 1174.6,
  "odds_state": "aging",
- "built": "Dec 15, 6:04 AM ET",
- "built_utc": "2026-12-15T11:04+00:00",
+ "built": "Dec 15, 9:04 AM ET",
+ "built_utc": "2026-12-15T14:04+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "",
- "top": [
-  {
-   "name": "Kasperi Kapanen",
-   "pos": "F",
-   "matchup": "EDM @ MTL",
-   "model": 0.2075,
-   "market": 0.1966,
-   "blend": 0.2055,
-   "best": 425,
-   "book": "betmgm",
-   "ev": 0.0789
-  },
-  {
-   "name": "Owen Tippett",
-   "pos": "F",
-   "matchup": "FLA @ PHI",
-   "model": 0.2428,
-   "market": 0.2318,
-   "blend": 0.2449,
-   "best": 333,
-   "book": "betmgm",
-   "ev": 0.0604
-  },
-  {
-   "name": "Tage Thompson",
-   "pos": "F",
-   "matchup": "BUF @ OTT",
-   "model": 0.4023,
-   "market": 0.3354,
-   "blend": 0.3835,
-   "best": 170,
-   "book": "betmgm",
-   "ev": 0.0354
-  },
-  {
-   "name": "Ryan Nugent-Hopkins",
-   "pos": "F",
-   "matchup": "EDM @ MTL",
-   "model": 0.2627,
-   "market": 0.2223,
-   "blend": 0.2456,
-   "best": 320,
-   "book": "betrivers",
-   "ev": 0.0315
-  },
-  {
-   "name": "Josh Doan",
-   "pos": "F",
-   "matchup": "BUF @ OTT",
-   "model": 0.2473,
-   "market": 0.2143,
-   "blend": 0.2338,
-   "best": 340,
-   "book": "circasports",
-   "ev": 0.0287
-  }
- ]
+ "top": []
 }
