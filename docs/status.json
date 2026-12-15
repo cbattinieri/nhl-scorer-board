@@ -1,5 +1,5 @@
 {
- "fp": "3564c8decf23877f",
+ "fp": "acc481ea8859e698",
  "missed_slates": 0,
  "missed_games": 0,
  "coverage_window": 14,
@@ -50,18 +50,51 @@
  "slate_date": "2026-12-15",
  "games": 11,
  "skaters": 396,
- "priced": 196,
+ "priced": 365,
  "model_refreshed": "Dec 15, 9:04 AM ET",
- "model_age_min": 550.9,
+ "model_age_min": 565.9,
  "model_state": "aging",
- "odds_refreshed": "Dec 15, 6:15 PM ET",
+ "odds_refreshed": "Dec 15, 6:30 PM ET",
  "odds_age_min": 0.1,
  "odds_state": "fresh",
- "built": "Dec 15, 6:15 PM ET",
- "built_utc": "2026-12-15T23:15+00:00",
+ "built": "Dec 15, 6:30 PM ET",
+ "built_utc": "2026-12-15T23:30+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "",
  "top": [
+  {
+   "name": "Tyler Seguin",
+   "pos": "F",
+   "matchup": "WSH @ DAL",
+   "model": 0.2325,
+   "market": 0.1819,
+   "blend": 0.204,
+   "best": 450,
+   "book": "betmgm",
+   "ev": 0.122
+  },
+  {
+   "name": "Ilya Protas",
+   "pos": "F",
+   "matchup": "WSH @ DAL",
+   "model": 0.2023,
+   "market": 0.1771,
+   "blend": 0.1893,
+   "best": 475,
+   "book": "betmgm",
+   "ev": 0.0885
+  },
+  {
+   "name": "Kailer Yamamoto",
+   "pos": "F",
+   "matchup": "NYI @ UTA",
+   "model": 0.1817,
+   "market": 0.153,
+   "blend": 0.1639,
+   "best": 550,
+   "book": "betrivers",
+   "ev": 0.0653
+  },
   {
    "name": "Zach Werenski",
    "pos": "D",
@@ -83,39 +116,6 @@
    "best": 460,
    "book": "betrivers",
    "ev": 0.0646
-  },
-  {
-   "name": "Sidney Crosby",
-   "pos": "F",
-   "matchup": "TBL @ PIT",
-   "model": 0.2985,
-   "market": 0.2593,
-   "blend": 0.2868,
-   "best": 270,
-   "book": "betmgm",
-   "ev": 0.0612
-  },
-  {
-   "name": "Jackson Blake",
-   "pos": "F",
-   "matchup": "CAR @ CBJ",
-   "model": 0.3277,
-   "market": 0.2834,
-   "blend": 0.3161,
-   "best": 220,
-   "book": "betmgm",
-   "ev": 0.0115
-  },
-  {
-   "name": "Alex Laferriere",
-   "pos": "F",
-   "matchup": "LAK @ DET",
-   "model": 0.3221,
-   "market": 0.2688,
-   "blend": 0.303,
-   "best": 230,
-   "book": "draftkings",
-   "ev": -0.0001
   }
  ]
 }
