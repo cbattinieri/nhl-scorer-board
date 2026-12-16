@@ -1,5 +1,5 @@
 {
- "fp": "b77403de77ff2a74",
+ "fp": "62fe3d92e1376891",
  "missed_slates": 0,
  "missed_games": 0,
  "coverage_window": 14,
@@ -47,75 +47,19 @@
    "odds": false
   }
  ],
- "slate_date": "2026-12-15",
- "games": 11,
- "skaters": 396,
- "priced": 365,
- "model_refreshed": "Dec 15, 9:04 AM ET",
- "model_age_min": 1260.1,
- "model_state": "aging",
+ "slate_date": "2026-12-16",
+ "games": 4,
+ "skaters": 144,
+ "priced": 0,
+ "model_refreshed": "Dec 16, 9:04 AM ET",
+ "model_age_min": 0.4,
+ "model_state": "fresh",
  "odds_refreshed": "Dec 15, 6:30 PM ET",
- "odds_age_min": 694.3,
+ "odds_age_min": 874.4,
  "odds_state": "aging",
- "built": "Dec 16, 6:04 AM ET",
- "built_utc": "2026-12-16T11:04+00:00",
+ "built": "Dec 16, 9:04 AM ET",
+ "built_utc": "2026-12-16T14:04+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "",
- "top": [
-  {
-   "name": "Tyler Seguin",
-   "pos": "F",
-   "matchup": "WSH @ DAL",
-   "model": 0.2325,
-   "market": 0.1819,
-   "blend": 0.204,
-   "best": 450,
-   "book": "betmgm",
-   "ev": 0.122
-  },
-  {
-   "name": "Ilya Protas",
-   "pos": "F",
-   "matchup": "WSH @ DAL",
-   "model": 0.2023,
-   "market": 0.1771,
-   "blend": 0.1893,
-   "best": 475,
-   "book": "betmgm",
-   "ev": 0.0885
-  },
-  {
-   "name": "Kailer Yamamoto",
-   "pos": "F",
-   "matchup": "NYI @ UTA",
-   "model": 0.1817,
-   "market": 0.153,
-   "blend": 0.1639,
-   "best": 550,
-   "book": "betrivers",
-   "ev": 0.0653
-  },
-  {
-   "name": "Zach Werenski",
-   "pos": "D",
-   "matchup": "CAR @ CBJ",
-   "model": 0.2181,
-   "market": 0.1849,
-   "blend": 0.201,
-   "best": 430,
-   "book": "circasports",
-   "ev": 0.0653
-  },
-  {
-   "name": "Valeri Nichushkin",
-   "pos": "F",
-   "matchup": "CAR @ CBJ",
-   "model": 0.2344,
-   "market": 0.1632,
-   "blend": 0.1901,
-   "best": 460,
-   "book": "betrivers",
-   "ev": 0.0646
-  }
- ]
+ "top": []
 }
