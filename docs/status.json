@@ -1,5 +1,5 @@
 {
- "fp": "e51e23892be111b6",
+ "fp": "ba85fcdf924d1c82",
  "missed_slates": 0,
  "missed_games": 0,
  "coverage_window": 14,
@@ -50,16 +50,72 @@
  "slate_date": "2026-12-17",
  "games": 8,
  "skaters": 288,
- "priced": 0,
+ "priced": 28,
  "model_refreshed": "Dec 17, 9:03 AM ET",
- "model_age_min": 31.6,
- "model_state": "fresh",
- "odds_refreshed": "Dec 17, 9:35 AM ET",
+ "model_age_min": 506.2,
+ "model_state": "aging",
+ "odds_refreshed": "Dec 17, 5:30 PM ET",
  "odds_age_min": 0.1,
  "odds_state": "fresh",
- "built": "Dec 17, 9:35 AM ET",
- "built_utc": "2026-12-17T14:35+00:00",
+ "built": "Dec 17, 5:30 PM ET",
+ "built_utc": "2026-12-17T22:30+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "",
- "top": []
+ "top": [
+  {
+   "name": "Yegor Sharangovich",
+   "pos": "F",
+   "matchup": "CGY @ TBL",
+   "model": 0.2122,
+   "market": 0.176,
+   "blend": 0.1922,
+   "best": 400,
+   "book": "fanduel",
+   "ev": -0.039
+  },
+  {
+   "name": "Brayden Point",
+   "pos": "F",
+   "matchup": "CGY @ TBL",
+   "model": 0.3723,
+   "market": 0.3422,
+   "blend": 0.3768,
+   "best": 150,
+   "book": "fanduel",
+   "ev": -0.058
+  },
+  {
+   "name": "Ilya Mikheyev",
+   "pos": "F",
+   "matchup": "CGY @ TBL",
+   "model": 0.2301,
+   "market": 0.1891,
+   "blend": 0.2086,
+   "best": 350,
+   "book": "draftkings",
+   "ev": -0.0613
+  },
+  {
+   "name": "Gage Goncalves",
+   "pos": "F",
+   "matchup": "CGY @ TBL",
+   "model": 0.2227,
+   "market": 0.2219,
+   "blend": 0.2297,
+   "best": 300,
+   "book": "betmgm",
+   "ev": -0.0812
+  },
+  {
+   "name": "Morgan Frost",
+   "pos": "F",
+   "matchup": "CGY @ TBL",
+   "model": 0.1968,
+   "market": 0.2022,
+   "blend": 0.2053,
+   "best": 345,
+   "book": "circasports",
+   "ev": -0.0864
+  }
+ ]
 }
