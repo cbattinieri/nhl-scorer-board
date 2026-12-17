@@ -1,5 +1,5 @@
 {
- "fp": "fb0ad44026d9adae",
+ "fp": "805f50ff11c1018f",
  "missed_slates": 0,
  "missed_games": 0,
  "coverage_window": 14,
@@ -50,15 +50,15 @@
  "slate_date": "2026-12-16",
  "games": 4,
  "skaters": 144,
- "priced": 36,
+ "priced": 135,
  "model_refreshed": "Dec 16, 9:04 AM ET",
- "model_age_min": 551.1,
+ "model_age_min": 596.1,
  "model_state": "aging",
- "odds_refreshed": "Dec 16, 6:15 PM ET",
+ "odds_refreshed": "Dec 16, 7:00 PM ET",
  "odds_age_min": 0.1,
  "odds_state": "fresh",
- "built": "Dec 16, 6:15 PM ET",
- "built_utc": "2026-12-16T23:15+00:00",
+ "built": "Dec 16, 7:00 PM ET",
+ "built_utc": "2026-12-17T00:00+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "",
  "top": [
@@ -85,6 +85,17 @@
    "ev": 0.0157
   },
   {
+   "name": "Gabriel Landeskog",
+   "pos": "F",
+   "matchup": "NYI @ COL",
+   "model": 0.3194,
+   "market": 0.2763,
+   "blend": 0.3076,
+   "best": 230,
+   "book": "fanduel",
+   "ev": 0.0151
+  },
+  {
    "name": "Tye Kartye",
    "pos": "F",
    "matchup": "NYR @ PHI",
@@ -105,17 +116,6 @@
    "best": 430,
    "book": "fanduel",
    "ev": 0.0091
-  },
-  {
-   "name": "Tyson Foerster",
-   "pos": "F",
-   "matchup": "NYR @ PHI",
-   "model": 0.2637,
-   "market": 0.252,
-   "blend": 0.2679,
-   "best": 275,
-   "book": "circasports",
-   "ev": 0.0046
   }
  ]
 }
