@@ -1,5 +1,5 @@
 {
- "fp": "c3240f2ec78dfc36",
+ "fp": "296b55f93823ef05",
  "missed_slates": 0,
  "missed_games": 0,
  "coverage_window": 14,
@@ -47,75 +47,19 @@
    "odds": false
   }
  ],
- "slate_date": "2026-12-16",
- "games": 4,
- "skaters": 144,
- "priced": 135,
- "model_refreshed": "Dec 16, 9:04 AM ET",
- "model_age_min": 896.1,
- "model_state": "aging",
+ "slate_date": "2026-12-17",
+ "games": 8,
+ "skaters": 288,
+ "priced": 0,
+ "model_refreshed": "Dec 17, 9:03 AM ET",
+ "model_age_min": 0.4,
+ "model_state": "fresh",
  "odds_refreshed": "Dec 16, 7:00 PM ET",
- "odds_age_min": 300.1,
- "odds_state": "fresh",
- "built": "Dec 17, 12:00 AM ET",
- "built_utc": "2026-12-17T05:00+00:00",
+ "odds_age_min": 844.2,
+ "odds_state": "aging",
+ "built": "Dec 17, 9:04 AM ET",
+ "built_utc": "2026-12-17T14:04+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "",
- "top": [
-  {
-   "name": "Denver Barkey",
-   "pos": "F",
-   "matchup": "NYR @ PHI",
-   "model": 0.2086,
-   "market": 0.1681,
-   "blend": 0.1849,
-   "best": 450,
-   "book": "draftkings",
-   "ev": 0.017
-  },
-  {
-   "name": "Travis Konecny",
-   "pos": "F",
-   "matchup": "NYR @ PHI",
-   "model": 0.2922,
-   "market": 0.2729,
-   "blend": 0.2944,
-   "best": 245,
-   "book": "circasports",
-   "ev": 0.0157
-  },
-  {
-   "name": "Gabriel Landeskog",
-   "pos": "F",
-   "matchup": "NYI @ COL",
-   "model": 0.3194,
-   "market": 0.2763,
-   "blend": 0.3076,
-   "best": 230,
-   "book": "fanduel",
-   "ev": 0.0151
-  },
-  {
-   "name": "Tye Kartye",
-   "pos": "F",
-   "matchup": "NYR @ PHI",
-   "model": 0.2006,
-   "market": 0.1664,
-   "blend": 0.1807,
-   "best": 460,
-   "book": "betrivers",
-   "ev": 0.0119
-  },
-  {
-   "name": "Christian Dvorak",
-   "pos": "F",
-   "matchup": "NYR @ PHI",
-   "model": 0.2114,
-   "market": 0.174,
-   "blend": 0.1904,
-   "best": 430,
-   "book": "fanduel",
-   "ev": 0.0091
-  }
- ]
+ "top": []
 }
