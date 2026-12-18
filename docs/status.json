@@ -1,5 +1,5 @@
 {
- "fp": "88546d1f13b5389f",
+ "fp": "bed90cd1714db062",
  "missed_slates": 0,
  "missed_games": 0,
  "coverage_window": 14,
@@ -47,75 +47,19 @@
    "odds": false
   }
  ],
- "slate_date": "2026-12-17",
+ "slate_date": "2026-12-18",
  "games": 8,
  "skaters": 288,
- "priced": 263,
- "model_refreshed": "Dec 17, 9:03 AM ET",
- "model_age_min": 896.2,
- "model_state": "aging",
+ "priced": 0,
+ "model_refreshed": "Dec 18, 9:03 AM ET",
+ "model_age_min": 0.3,
+ "model_state": "fresh",
  "odds_refreshed": "Dec 17, 6:15 PM ET",
- "odds_age_min": 344.8,
- "odds_state": "fresh",
- "built": "Dec 18, 12:00 AM ET",
- "built_utc": "2026-12-18T05:00+00:00",
+ "odds_age_min": 888.9,
+ "odds_state": "aging",
+ "built": "Dec 18, 9:04 AM ET",
+ "built_utc": "2026-12-18T14:04+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "",
- "top": [
-  {
-   "name": "Tyler Seguin",
-   "pos": "F",
-   "matchup": "DAL @ EDM",
-   "model": 0.2193,
-   "market": 0.1746,
-   "blend": 0.1937,
-   "best": 500,
-   "book": "betrivers",
-   "ev": 0.1622
-  },
-  {
-   "name": "Ryan Nugent-Hopkins",
-   "pos": "F",
-   "matchup": "DAL @ EDM",
-   "model": 0.2482,
-   "market": 0.2142,
-   "blend": 0.2341,
-   "best": 390,
-   "book": "betrivers",
-   "ev": 0.1471
-  },
-  {
-   "name": "Auston Matthews",
-   "pos": "F",
-   "matchup": "TOR @ NJD",
-   "model": 0.414,
-   "market": 0.3199,
-   "blend": 0.3765,
-   "best": 185,
-   "book": "draftkings",
-   "ev": 0.073
-  },
-  {
-   "name": "Evan Rodrigues",
-   "pos": "F",
-   "matchup": "TOR @ NJD",
-   "model": 0.1914,
-   "market": 0.148,
-   "blend": 0.1637,
-   "best": 550,
-   "book": "draftkings",
-   "ev": 0.0641
-  },
-  {
-   "name": "Connor McDavid",
-   "pos": "F",
-   "matchup": "DAL @ EDM",
-   "model": 0.4243,
-   "market": 0.3962,
-   "blend": 0.4365,
-   "best": 143,
-   "book": "betrivers",
-   "ev": 0.0607
-  }
- ]
+ "top": []
 }
