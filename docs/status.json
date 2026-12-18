@@ -1,5 +1,5 @@
 {
- "fp": "718d89805f9b5018",
+ "fp": "14bf2a386fe6aa51",
  "missed_slates": 0,
  "missed_games": 0,
  "coverage_window": 14,
@@ -50,15 +50,15 @@
  "slate_date": "2026-12-18",
  "games": 8,
  "skaters": 288,
- "priced": 35,
+ "priced": 268,
  "model_refreshed": "Dec 18, 9:03 AM ET",
- "model_age_min": 161.3,
+ "model_age_min": 206.3,
  "model_state": "fresh",
- "odds_refreshed": "Dec 18, 11:45 AM ET",
+ "odds_refreshed": "Dec 18, 12:30 PM ET",
  "odds_age_min": 0.1,
  "odds_state": "fresh",
- "built": "Dec 18, 11:45 AM ET",
- "built_utc": "2026-12-18T16:45+00:00",
+ "built": "Dec 18, 12:30 PM ET",
+ "built_utc": "2026-12-18T17:30+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "",
  "top": [
@@ -96,26 +96,26 @@
    "ev": 0.0896
   },
   {
-   "name": "Frank Nazar",
-   "pos": "F",
-   "matchup": "CHI @ OTT",
-   "model": 0.2451,
-   "market": 0.254,
-   "blend": 0.2618,
-   "best": 300,
+   "name": "Roman Josi",
+   "pos": "D",
+   "matchup": "NSH @ NYR",
+   "model": 0.2185,
+   "market": 0.1846,
+   "blend": 0.2009,
+   "best": 425,
    "book": "betmgm",
-   "ev": 0.0472
+   "ev": 0.0547
   },
   {
-   "name": "Tyler Bertuzzi",
+   "name": "Travis Konecny",
    "pos": "F",
-   "matchup": "CHI @ OTT",
-   "model": 0.2511,
-   "market": 0.2396,
-   "blend": 0.2539,
-   "best": 310,
+   "matchup": "DET @ PHI",
+   "model": 0.2832,
+   "market": 0.2482,
+   "blend": 0.2727,
+   "best": 285,
    "book": "betrivers",
-   "ev": 0.041
+   "ev": 0.0499
   }
  ]
 }
