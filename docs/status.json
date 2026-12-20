@@ -1,5 +1,5 @@
 {
- "fp": "5a5b758075ecc7f9",
+ "fp": "ae50b6c86b7f0415",
  "missed_slates": 0,
  "missed_games": 0,
  "coverage_window": 14,
@@ -50,16 +50,72 @@
  "slate_date": "2026-12-20",
  "games": 8,
  "skaters": 288,
- "priced": 0,
+ "priced": 31,
  "model_refreshed": "Dec 20, 9:03 AM ET",
- "model_age_min": 31.7,
+ "model_age_min": 161.3,
  "model_state": "fresh",
- "odds_refreshed": "Dec 20, 9:35 AM ET",
+ "odds_refreshed": "Dec 20, 11:45 AM ET",
  "odds_age_min": 0.1,
  "odds_state": "fresh",
- "built": "Dec 20, 9:35 AM ET",
- "built_utc": "2026-12-20T14:35+00:00",
+ "built": "Dec 20, 11:45 AM ET",
+ "built_utc": "2026-12-20T16:45+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "",
- "top": []
+ "top": [
+  {
+   "name": "Christian Dvorak",
+   "pos": "F",
+   "matchup": "PHI @ BOS",
+   "model": 0.2107,
+   "market": 0.171,
+   "blend": 0.1879,
+   "best": 480,
+   "book": "betrivers",
+   "ev": 0.0898
+  },
+  {
+   "name": "Travis Konecny",
+   "pos": "F",
+   "matchup": "PHI @ BOS",
+   "model": 0.2796,
+   "market": 0.2392,
+   "blend": 0.2646,
+   "best": 295,
+   "book": "circasports",
+   "ev": 0.0452
+  },
+  {
+   "name": "JJ Peterka",
+   "pos": "F",
+   "matchup": "PHI @ BOS",
+   "model": 0.2579,
+   "market": 0.2744,
+   "blend": 0.2816,
+   "best": 270,
+   "book": "betmgm",
+   "ev": 0.0419
+  },
+  {
+   "name": "Tyson Foerster",
+   "pos": "F",
+   "matchup": "PHI @ BOS",
+   "model": 0.2589,
+   "market": 0.2429,
+   "blend": 0.2593,
+   "best": 290,
+   "book": "betrivers",
+   "ev": 0.0113
+  },
+  {
+   "name": "Pavel Zacha",
+   "pos": "F",
+   "matchup": "PHI @ BOS",
+   "model": 0.2417,
+   "market": 0.2547,
+   "blend": 0.2609,
+   "best": 270,
+   "book": "circasports",
+   "ev": -0.0347
+  }
+ ]
 }
