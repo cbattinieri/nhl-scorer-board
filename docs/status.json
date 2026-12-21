@@ -1,5 +1,5 @@
 {
- "fp": "abb0c28df9e3959b",
+ "fp": "f5693025fc0df607",
  "missed_slates": 0,
  "missed_games": 0,
  "coverage_window": 14,
@@ -47,75 +47,19 @@
    "odds": false
   }
  ],
- "slate_date": "2026-12-20",
- "games": 8,
- "skaters": 288,
- "priced": 220,
- "model_refreshed": "Dec 20, 9:03 AM ET",
- "model_age_min": 896.3,
- "model_state": "aging",
+ "slate_date": "2026-12-21",
+ "games": 5,
+ "skaters": 180,
+ "priced": 0,
+ "model_refreshed": "Dec 21, 9:03 AM ET",
+ "model_age_min": 0.4,
+ "model_state": "fresh",
  "odds_refreshed": "Dec 20, 12:30 PM ET",
- "odds_age_min": 690.1,
+ "odds_age_min": 1234.2,
  "odds_state": "aging",
- "built": "Dec 21, 12:00 AM ET",
- "built_utc": "2026-12-21T05:00+00:00",
+ "built": "Dec 21, 9:04 AM ET",
+ "built_utc": "2026-12-21T14:04+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "",
- "top": [
-  {
-   "name": "Ryan Nugent-Hopkins",
-   "pos": "F",
-   "matchup": "ANA @ EDM",
-   "model": 0.2523,
-   "market": 0.2285,
-   "blend": 0.2462,
-   "best": 350,
-   "book": "betrivers",
-   "ev": 0.1079
-  },
-  {
-   "name": "Christian Dvorak",
-   "pos": "F",
-   "matchup": "PHI @ BOS",
-   "model": 0.2107,
-   "market": 0.171,
-   "blend": 0.1879,
-   "best": 480,
-   "book": "betrivers",
-   "ev": 0.0898
-  },
-  {
-   "name": "Nicolas Roy",
-   "pos": "F",
-   "matchup": "SEA @ COL",
-   "model": 0.1906,
-   "market": 0.1481,
-   "blend": 0.1634,
-   "best": 550,
-   "book": "draftkings",
-   "ev": 0.0621
-  },
-  {
-   "name": "Josh Doan",
-   "pos": "F",
-   "matchup": "LAK @ BUF",
-   "model": 0.2965,
-   "market": 0.2548,
-   "blend": 0.2827,
-   "best": 275,
-   "book": "betrivers",
-   "ev": 0.0601
-  },
-  {
-   "name": "Travis Konecny",
-   "pos": "F",
-   "matchup": "PHI @ BOS",
-   "model": 0.2796,
-   "market": 0.2392,
-   "blend": 0.2646,
-   "best": 295,
-   "book": "circasports",
-   "ev": 0.0452
-  }
- ]
+ "top": []
 }
