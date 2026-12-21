@@ -1,5 +1,5 @@
 {
- "fp": "cfdf1c5a62665405",
+ "fp": "8831ee75e10d1fc6",
  "missed_slates": 0,
  "missed_games": 0,
  "coverage_window": 14,
@@ -50,16 +50,72 @@
  "slate_date": "2026-12-21",
  "games": 5,
  "skaters": 180,
- "priced": 0,
+ "priced": 33,
  "model_refreshed": "Dec 21, 9:03 AM ET",
- "model_age_min": 31.6,
+ "model_age_min": 221.2,
  "model_state": "fresh",
- "odds_refreshed": "Dec 21, 9:35 AM ET",
+ "odds_refreshed": "Dec 21, 12:45 PM ET",
  "odds_age_min": 0.1,
  "odds_state": "fresh",
- "built": "Dec 21, 9:35 AM ET",
- "built_utc": "2026-12-21T14:35+00:00",
+ "built": "Dec 21, 12:45 PM ET",
+ "built_utc": "2026-12-21T17:45+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "",
- "top": []
+ "top": [
+  {
+   "name": "Jack Roslovic",
+   "pos": "F",
+   "matchup": "WSH @ TOR",
+   "model": 0.2119,
+   "market": 0.2141,
+   "blend": 0.2198,
+   "best": 360,
+   "book": "betmgm",
+   "ev": 0.0111
+  },
+  {
+   "name": "Auston Matthews",
+   "pos": "F",
+   "matchup": "WSH @ TOR",
+   "model": 0.4113,
+   "market": 0.3562,
+   "blend": 0.4023,
+   "best": 150,
+   "book": "circasports",
+   "ev": 0.0058
+  },
+  {
+   "name": "John Tavares",
+   "pos": "F",
+   "matchup": "WSH @ TOR",
+   "model": 0.2761,
+   "market": 0.2068,
+   "blend": 0.2387,
+   "best": 320,
+   "book": "fanduel",
+   "ev": 0.0025
+  },
+  {
+   "name": "Justin Sourdif",
+   "pos": "F",
+   "matchup": "WSH @ TOR",
+   "model": 0.1885,
+   "market": 0.1398,
+   "blend": 0.1564,
+   "best": 525,
+   "book": "fanduel",
+   "ev": -0.0225
+  },
+  {
+   "name": "Pierre-Luc Dubois",
+   "pos": "F",
+   "matchup": "WSH @ TOR",
+   "model": 0.2313,
+   "market": 0.2079,
+   "blend": 0.223,
+   "best": 330,
+   "book": "draftkings",
+   "ev": -0.0411
+  }
+ ]
 }
