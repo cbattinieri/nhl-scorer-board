@@ -1,5 +1,5 @@
 {
- "fp": "db25a18ae804166e",
+ "fp": "25ecd3083d5cb09c",
  "missed_slates": 0,
  "missed_games": 0,
  "coverage_window": 14,
@@ -50,15 +50,15 @@
  "slate_date": "2026-12-22",
  "games": 11,
  "skaters": 396,
- "priced": 191,
+ "priced": 353,
  "model_refreshed": "Dec 22, 9:03 AM ET",
- "model_age_min": 521.3,
+ "model_age_min": 566.3,
  "model_state": "aging",
- "odds_refreshed": "Dec 22, 5:45 PM ET",
+ "odds_refreshed": "Dec 22, 6:30 PM ET",
  "odds_age_min": 0.1,
  "odds_state": "fresh",
- "built": "Dec 22, 5:45 PM ET",
- "built_utc": "2026-12-22T22:45+00:00",
+ "built": "Dec 22, 6:30 PM ET",
+ "built_utc": "2026-12-22T23:30+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "",
  "top": [
@@ -70,7 +70,7 @@
    "market": 0.1947,
    "blend": 0.227,
    "best": 375,
-   "book": "circasports",
+   "book": "betmgm",
    "ev": 0.0783
   },
   {
@@ -81,7 +81,7 @@
    "market": 0.2059,
    "blend": 0.2379,
    "best": 350,
-   "book": "fanatics",
+   "book": "fanduel",
    "ev": 0.0706
   },
   {
@@ -103,19 +103,19 @@
    "market": 0.3476,
    "blend": 0.3944,
    "best": 170,
-   "book": "draftkings",
+   "book": "circasports",
    "ev": 0.0649
   },
   {
-   "name": "Matthew Knies",
-   "pos": "F",
-   "matchup": "MTL @ CBJ",
-   "model": 0.2783,
-   "market": 0.2567,
-   "blend": 0.2771,
-   "best": 275,
-   "book": "circasports",
-   "ev": 0.0391
+   "name": "Miro Heiskanen",
+   "pos": "D",
+   "matchup": "CGY @ DAL",
+   "model": 0.1494,
+   "market": 0.1786,
+   "blend": 0.1691,
+   "best": 525,
+   "book": "betmgm",
+   "ev": 0.0569
   }
  ]
 }
