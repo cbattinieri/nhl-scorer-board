@@ -1,5 +1,5 @@
 {
- "fp": "70b8a8e278850aa6",
+ "fp": "2894c002dc70cc5a",
  "missed_slates": 0,
  "missed_games": 0,
  "coverage_window": 14,
@@ -47,75 +47,19 @@
    "odds": false
   }
  ],
- "slate_date": "2026-12-21",
- "games": 5,
- "skaters": 180,
- "priced": 164,
- "model_refreshed": "Dec 21, 9:03 AM ET",
- "model_age_min": 896.2,
- "model_state": "aging",
+ "slate_date": "2026-12-22",
+ "games": 11,
+ "skaters": 396,
+ "priced": 0,
+ "model_refreshed": "Dec 22, 9:03 AM ET",
+ "model_age_min": 0.4,
+ "model_state": "fresh",
  "odds_refreshed": "Dec 21, 1:30 PM ET",
- "odds_age_min": 630.1,
+ "odds_age_min": 1174.2,
  "odds_state": "aging",
- "built": "Dec 22, 12:00 AM ET",
- "built_utc": "2026-12-22T05:00+00:00",
+ "built": "Dec 22, 9:04 AM ET",
+ "built_utc": "2026-12-22T14:04+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "",
- "top": [
-  {
-   "name": "Jordan Staal",
-   "pos": "F",
-   "matchup": "CAR @ VGK",
-   "model": 0.1752,
-   "market": 0.1469,
-   "blend": 0.1571,
-   "best": 575,
-   "book": "fanatics",
-   "ev": 0.0604
-  },
-  {
-   "name": "Travis Konecny",
-   "pos": "F",
-   "matchup": "CBJ @ PHI",
-   "model": 0.2912,
-   "market": 0.2321,
-   "blend": 0.2636,
-   "best": 300,
-   "book": "circasports",
-   "ev": 0.0544
-  },
-  {
-   "name": "Valeri Nichushkin",
-   "pos": "F",
-   "matchup": "CBJ @ PHI",
-   "model": 0.2514,
-   "market": 0.1945,
-   "blend": 0.2204,
-   "best": 370,
-   "book": "betrivers",
-   "ev": 0.0359
-  },
-  {
-   "name": "Carter Verhaeghe",
-   "pos": "F",
-   "matchup": "STL @ FLA",
-   "model": 0.2959,
-   "market": 0.2567,
-   "blend": 0.2839,
-   "best": 260,
-   "book": "betmgm",
-   "ev": 0.022
-  },
-  {
-   "name": "Marco Rossi",
-   "pos": "F",
-   "matchup": "UTA @ VAN",
-   "model": 0.2465,
-   "market": 0.2398,
-   "blend": 0.2522,
-   "best": 305,
-   "book": "circasports",
-   "ev": 0.0214
-  }
- ]
+ "top": []
 }
