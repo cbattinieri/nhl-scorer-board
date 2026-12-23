@@ -1,5 +1,5 @@
 {
- "fp": "4da340f0ec68d939",
+ "fp": "8ca462317797d746",
  "missed_slates": 0,
  "missed_games": 0,
  "coverage_window": 14,
@@ -52,13 +52,13 @@
  "skaters": 396,
  "priced": 353,
  "model_refreshed": "Dec 22, 9:03 AM ET",
- "model_age_min": 776.3,
+ "model_age_min": 836.6,
  "model_state": "aging",
  "odds_refreshed": "Dec 22, 6:30 PM ET",
- "odds_age_min": 210.1,
+ "odds_age_min": 270.4,
  "odds_state": "fresh",
- "built": "Dec 22, 10:00 PM ET",
- "built_utc": "2026-12-23T03:00+00:00",
+ "built": "Dec 22, 11:00 PM ET",
+ "built_utc": "2026-12-23T04:00+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "",
  "top": [
@@ -70,7 +70,7 @@
    "market": 0.1947,
    "blend": 0.227,
    "best": 375,
-   "book": "betmgm",
+   "book": "circasports",
    "ev": 0.0783
   },
   {
