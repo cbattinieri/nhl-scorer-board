@@ -1,5 +1,5 @@
 {
- "fp": "594e5a9ff4019cbe",
+ "fp": "ddf9eafd1e30502a",
  "missed_slates": 0,
  "missed_games": 0,
  "coverage_window": 14,
@@ -50,15 +50,15 @@
  "slate_date": "2026-12-26",
  "games": 11,
  "skaters": 396,
- "priced": 30,
+ "priced": 354,
  "model_refreshed": "Dec 26, 9:04 AM ET",
- "model_age_min": 446.2,
+ "model_age_min": 491.3,
  "model_state": "aging",
- "odds_refreshed": "Dec 26, 4:30 PM ET",
+ "odds_refreshed": "Dec 26, 5:15 PM ET",
  "odds_age_min": 0.1,
  "odds_state": "fresh",
- "built": "Dec 26, 4:30 PM ET",
- "built_utc": "2026-12-26T21:30+00:00",
+ "built": "Dec 26, 5:15 PM ET",
+ "built_utc": "2026-12-26T22:15+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "",
  "top": [
@@ -107,15 +107,15 @@
    "ev": 0.0875
   },
   {
-   "name": "Carter Verhaeghe",
+   "name": "William Nylander",
    "pos": "F",
-   "matchup": "TBL @ FLA",
-   "model": 0.2845,
-   "market": 0.2366,
-   "blend": 0.2645,
-   "best": 300,
+   "matchup": "TOR @ MTL",
+   "model": 0.2866,
+   "market": 0.2513,
+   "blend": 0.2763,
+   "best": 290,
    "book": "betmgm",
-   "ev": 0.058
+   "ev": 0.0776
   }
  ]
 }
