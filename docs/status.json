@@ -1,5 +1,5 @@
 {
- "fp": "18f4d7a66b9b4982",
+ "fp": "594e5a9ff4019cbe",
  "missed_slates": 0,
  "missed_games": 0,
  "coverage_window": 14,
@@ -50,16 +50,72 @@
  "slate_date": "2026-12-26",
  "games": 11,
  "skaters": 396,
- "priced": 0,
+ "priced": 30,
  "model_refreshed": "Dec 26, 9:04 AM ET",
- "model_age_min": 31.0,
- "model_state": "fresh",
- "odds_refreshed": "Dec 26, 9:35 AM ET",
+ "model_age_min": 446.2,
+ "model_state": "aging",
+ "odds_refreshed": "Dec 26, 4:30 PM ET",
  "odds_age_min": 0.1,
  "odds_state": "fresh",
- "built": "Dec 26, 9:35 AM ET",
- "built_utc": "2026-12-26T14:35+00:00",
+ "built": "Dec 26, 4:30 PM ET",
+ "built_utc": "2026-12-26T21:30+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "",
- "top": []
+ "top": [
+  {
+   "name": "Ilya Mikheyev",
+   "pos": "F",
+   "matchup": "TBL @ FLA",
+   "model": 0.2091,
+   "market": 0.1603,
+   "blend": 0.1792,
+   "best": 525,
+   "book": "fanduel",
+   "ev": 0.12
+  },
+  {
+   "name": "Gage Goncalves",
+   "pos": "F",
+   "matchup": "TBL @ FLA",
+   "model": 0.1951,
+   "market": 0.1469,
+   "blend": 0.1641,
+   "best": 575,
+   "book": "betmgm",
+   "ev": 0.1077
+  },
+  {
+   "name": "Brayden Point",
+   "pos": "F",
+   "matchup": "TBL @ FLA",
+   "model": 0.3548,
+   "market": 0.2801,
+   "blend": 0.3239,
+   "best": 240,
+   "book": "draftkings",
+   "ev": 0.1013
+  },
+  {
+   "name": "Sam Reinhart",
+   "pos": "F",
+   "matchup": "TBL @ FLA",
+   "model": 0.3727,
+   "market": 0.3225,
+   "blend": 0.3625,
+   "best": 200,
+   "book": "betmgm",
+   "ev": 0.0875
+  },
+  {
+   "name": "Carter Verhaeghe",
+   "pos": "F",
+   "matchup": "TBL @ FLA",
+   "model": 0.2845,
+   "market": 0.2366,
+   "blend": 0.2645,
+   "best": 300,
+   "book": "betmgm",
+   "ev": 0.058
+  }
+ ]
 }
