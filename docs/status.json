@@ -1,5 +1,5 @@
 {
- "fp": "0a395d09252e8bca",
+ "fp": "91081f3e92ba1394",
  "missed_slates": 0,
  "missed_games": 0,
  "coverage_window": 14,
@@ -50,16 +50,72 @@
  "slate_date": "2026-12-27",
  "games": 7,
  "skaters": 252,
- "priced": 0,
+ "priced": 33,
  "model_refreshed": "Dec 27, 9:04 AM ET",
- "model_age_min": 31.0,
+ "model_age_min": 281.3,
  "model_state": "fresh",
- "odds_refreshed": "Dec 27, 9:35 AM ET",
+ "odds_refreshed": "Dec 27, 1:45 PM ET",
  "odds_age_min": 0.1,
  "odds_state": "fresh",
- "built": "Dec 27, 9:35 AM ET",
- "built_utc": "2026-12-27T14:35+00:00",
+ "built": "Dec 27, 1:45 PM ET",
+ "built_utc": "2026-12-27T18:45+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "",
- "top": []
+ "top": [
+  {
+   "name": "Anton Frondell",
+   "pos": "F",
+   "matchup": "PHI @ CHI",
+   "model": 0.2436,
+   "market": 0.2212,
+   "blend": 0.2375,
+   "best": 360,
+   "book": "betmgm",
+   "ev": 0.0925
+  },
+  {
+   "name": "Ryan Donato",
+   "pos": "F",
+   "matchup": "PHI @ CHI",
+   "model": 0.186,
+   "market": 0.1747,
+   "blend": 0.1814,
+   "best": 480,
+   "book": "circasports",
+   "ev": 0.0521
+  },
+  {
+   "name": "Tyson Foerster",
+   "pos": "F",
+   "matchup": "PHI @ CHI",
+   "model": 0.2578,
+   "market": 0.2576,
+   "blend": 0.2695,
+   "best": 265,
+   "book": "betrivers",
+   "ev": -0.0163
+  },
+  {
+   "name": "Tyler Bertuzzi",
+   "pos": "F",
+   "matchup": "PHI @ CHI",
+   "model": 0.2637,
+   "market": 0.2877,
+   "blend": 0.2935,
+   "best": 235,
+   "book": "circasports",
+   "ev": -0.0168
+  },
+  {
+   "name": "Travis Konecny",
+   "pos": "F",
+   "matchup": "PHI @ CHI",
+   "model": 0.2767,
+   "market": 0.2738,
+   "blend": 0.2889,
+   "best": 235,
+   "book": "draftkings",
+   "ev": -0.0322
+  }
+ ]
 }
