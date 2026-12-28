@@ -1,5 +1,5 @@
 {
- "fp": "834604253de4f4a1",
+ "fp": "7e90b736fd58371b",
  "missed_slates": 0,
  "missed_games": 0,
  "coverage_window": 14,
@@ -47,75 +47,19 @@
    "odds": false
   }
  ],
- "slate_date": "2026-12-27",
+ "slate_date": "2026-12-28",
  "games": 7,
  "skaters": 252,
- "priced": 223,
- "model_refreshed": "Dec 27, 9:04 AM ET",
- "model_age_min": 896.3,
- "model_state": "aging",
+ "priced": 0,
+ "model_refreshed": "Dec 28, 9:04 AM ET",
+ "model_age_min": 0.4,
+ "model_state": "fresh",
  "odds_refreshed": "Dec 27, 2:30 PM ET",
- "odds_age_min": 570.1,
+ "odds_age_min": 1114.2,
  "odds_state": "aging",
- "built": "Dec 28, 12:00 AM ET",
- "built_utc": "2026-12-28T05:00+00:00",
+ "built": "Dec 28, 9:04 AM ET",
+ "built_utc": "2026-12-28T14:04+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "",
- "top": [
-  {
-   "name": "Michael Amadio",
-   "pos": "F",
-   "matchup": "OTT @ NYI",
-   "model": 0.2169,
-   "market": 0.2074,
-   "blend": 0.217,
-   "best": 420,
-   "book": "betrivers",
-   "ev": 0.1284
-  },
-  {
-   "name": "Valeri Nichushkin",
-   "pos": "F",
-   "matchup": "EDM @ CBJ",
-   "model": 0.2582,
-   "market": 0.2107,
-   "blend": 0.2352,
-   "best": 370,
-   "book": "betrivers",
-   "ev": 0.1054
-  },
-  {
-   "name": "Alex Newhook",
-   "pos": "F",
-   "matchup": "DAL @ MTL",
-   "model": 0.1738,
-   "market": 0.2072,
-   "blend": 0.199,
-   "best": 450,
-   "book": "betmgm",
-   "ev": 0.0945
-  },
-  {
-   "name": "Anton Frondell",
-   "pos": "F",
-   "matchup": "PHI @ CHI",
-   "model": 0.2436,
-   "market": 0.2212,
-   "blend": 0.2375,
-   "best": 360,
-   "book": "betmgm",
-   "ev": 0.0925
-  },
-  {
-   "name": "Dylan Larkin",
-   "pos": "F",
-   "matchup": "DAL @ MTL",
-   "model": 0.3145,
-   "market": 0.2569,
-   "blend": 0.2911,
-   "best": 270,
-   "book": "betmgm",
-   "ev": 0.0771
-  }
- ]
+ "top": []
 }
