@@ -1,5 +1,5 @@
 {
- "fp": "dfc49ddb3bd6f561",
+ "fp": "e9fba24b91cf7da0",
  "missed_slates": 0,
  "missed_games": 0,
  "coverage_window": 14,
@@ -50,18 +50,29 @@
  "slate_date": "2026-12-28",
  "games": 7,
  "skaters": 252,
- "priced": 31,
+ "priced": 225,
  "model_refreshed": "Dec 28, 9:04 AM ET",
- "model_age_min": 221.2,
+ "model_age_min": 266.3,
  "model_state": "fresh",
- "odds_refreshed": "Dec 28, 12:45 PM ET",
+ "odds_refreshed": "Dec 28, 1:30 PM ET",
  "odds_age_min": 0.1,
  "odds_state": "fresh",
- "built": "Dec 28, 12:45 PM ET",
- "built_utc": "2026-12-28T17:45+00:00",
+ "built": "Dec 28, 1:30 PM ET",
+ "built_utc": "2026-12-28T18:30+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "",
  "top": [
+  {
+   "name": "Filip Forsberg",
+   "pos": "F",
+   "matchup": "NSH @ FLA",
+   "model": 0.3598,
+   "market": 0.3304,
+   "blend": 0.3632,
+   "best": 200,
+   "book": "betmgm",
+   "ev": 0.0896
+  },
   {
    "name": "Blake Coleman",
    "pos": "F",
@@ -74,48 +85,37 @@
    "ev": 0.0604
   },
   {
-   "name": "Mark Stone",
+   "name": "Brayden Point",
    "pos": "F",
-   "matchup": "VGK @ MIN",
-   "model": 0.2935,
-   "market": 0.2947,
-   "blend": 0.3108,
-   "best": 225,
-   "book": "circasports",
-   "ev": 0.0101
+   "matchup": "TBL @ CAR",
+   "model": 0.3229,
+   "market": 0.2672,
+   "blend": 0.3021,
+   "best": 250,
+   "book": "betmgm",
+   "ev": 0.0574
   },
   {
-   "name": "Ryan Hartman",
+   "name": "Alex Tuch",
    "pos": "F",
-   "matchup": "VGK @ MIN",
-   "model": 0.2392,
-   "market": 0.1927,
-   "blend": 0.2146,
-   "best": 370,
-   "book": "draftkings",
-   "ev": 0.0086
+   "matchup": "EDM @ WSH",
+   "model": 0.317,
+   "market": 0.3431,
+   "blend": 0.355,
+   "best": 195,
+   "book": "betmgm",
+   "ev": 0.0473
   },
   {
-   "name": "Jack Eichel",
+   "name": "Brock Boeser",
    "pos": "F",
-   "matchup": "VGK @ MIN",
-   "model": 0.326,
-   "market": 0.3266,
-   "blend": 0.3469,
-   "best": 190,
-   "book": "circasports",
-   "ev": 0.006
-  },
-  {
-   "name": "Kirill Kaprizov",
-   "pos": "F",
-   "matchup": "VGK @ MIN",
-   "model": 0.4004,
-   "market": 0.4182,
-   "blend": 0.4426,
-   "best": 123,
-   "book": "betrivers",
-   "ev": -0.013
+   "matchup": "LAK @ VAN",
+   "model": 0.3029,
+   "market": 0.2737,
+   "blend": 0.2992,
+   "best": 250,
+   "book": "betmgm",
+   "ev": 0.0472
   }
  ]
 }
