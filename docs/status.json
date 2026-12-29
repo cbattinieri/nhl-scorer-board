@@ -1,5 +1,5 @@
 {
- "fp": "33938375402b57a2",
+ "fp": "aacabd7851db5699",
  "missed_slates": 0,
  "missed_games": 0,
  "coverage_window": 14,
@@ -47,75 +47,19 @@
    "odds": false
   }
  ],
- "slate_date": "2026-12-28",
- "games": 7,
- "skaters": 252,
- "priced": 225,
- "model_refreshed": "Dec 28, 9:04 AM ET",
- "model_age_min": 896.2,
- "model_state": "aging",
+ "slate_date": "2026-12-29",
+ "games": 11,
+ "skaters": 396,
+ "priced": 0,
+ "model_refreshed": "Dec 29, 9:04 AM ET",
+ "model_age_min": 0.4,
+ "model_state": "fresh",
  "odds_refreshed": "Dec 28, 1:30 PM ET",
- "odds_age_min": 630.1,
+ "odds_age_min": 1174.1,
  "odds_state": "aging",
- "built": "Dec 29, 12:00 AM ET",
- "built_utc": "2026-12-29T05:00+00:00",
+ "built": "Dec 29, 9:04 AM ET",
+ "built_utc": "2026-12-29T14:04+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "",
- "top": [
-  {
-   "name": "Filip Forsberg",
-   "pos": "F",
-   "matchup": "NSH @ FLA",
-   "model": 0.3598,
-   "market": 0.3304,
-   "blend": 0.3632,
-   "best": 200,
-   "book": "betmgm",
-   "ev": 0.0896
-  },
-  {
-   "name": "Blake Coleman",
-   "pos": "F",
-   "matchup": "VGK @ MIN",
-   "model": 0.2724,
-   "market": 0.2115,
-   "blend": 0.241,
-   "best": 340,
-   "book": "draftkings",
-   "ev": 0.0604
-  },
-  {
-   "name": "Brayden Point",
-   "pos": "F",
-   "matchup": "TBL @ CAR",
-   "model": 0.3229,
-   "market": 0.2672,
-   "blend": 0.3021,
-   "best": 250,
-   "book": "betmgm",
-   "ev": 0.0574
-  },
-  {
-   "name": "Alex Tuch",
-   "pos": "F",
-   "matchup": "EDM @ WSH",
-   "model": 0.317,
-   "market": 0.3431,
-   "blend": 0.355,
-   "best": 195,
-   "book": "betmgm",
-   "ev": 0.0473
-  },
-  {
-   "name": "Brock Boeser",
-   "pos": "F",
-   "matchup": "LAK @ VAN",
-   "model": 0.3029,
-   "market": 0.2737,
-   "blend": 0.2992,
-   "best": 250,
-   "book": "betmgm",
-   "ev": 0.0472
-  }
- ]
+ "top": []
 }
