@@ -1,5 +1,5 @@
 {
- "fp": "c1491542923e5a3f",
+ "fp": "054cb275fc898542",
  "missed_slates": 0,
  "missed_games": 0,
  "coverage_window": 14,
@@ -47,75 +47,19 @@
    "odds": false
   }
  ],
- "slate_date": "2026-12-29",
- "games": 11,
- "skaters": 396,
- "priced": 347,
- "model_refreshed": "Dec 29, 9:04 AM ET",
- "model_age_min": 896.3,
- "model_state": "aging",
+ "slate_date": "2026-12-30",
+ "games": 5,
+ "skaters": 180,
+ "priced": 0,
+ "model_refreshed": "Dec 30, 9:04 AM ET",
+ "model_age_min": 0.4,
+ "model_state": "fresh",
  "odds_refreshed": "Dec 29, 6:30 PM ET",
- "odds_age_min": 330.1,
- "odds_state": "fresh",
- "built": "Dec 30, 12:00 AM ET",
- "built_utc": "2026-12-30T05:00+00:00",
+ "odds_age_min": 874.2,
+ "odds_state": "aging",
+ "built": "Dec 30, 9:04 AM ET",
+ "built_utc": "2026-12-30T14:04+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "",
- "top": [
-  {
-   "name": "Michael Amadio",
-   "pos": "F",
-   "matchup": "DAL @ OTT",
-   "model": 0.2133,
-   "market": 0.1839,
-   "blend": 0.1984,
-   "best": 480,
-   "book": "betrivers",
-   "ev": 0.1507
-  },
-  {
-   "name": "Valeri Nichushkin",
-   "pos": "F",
-   "matchup": "CBJ @ MTL",
-   "model": 0.2623,
-   "market": 0.1904,
-   "blend": 0.2211,
-   "best": 420,
-   "book": "circasports",
-   "ev": 0.1497
-  },
-  {
-   "name": "Filip Forsberg",
-   "pos": "F",
-   "matchup": "NSH @ TBL",
-   "model": 0.3589,
-   "market": 0.3455,
-   "blend": 0.3738,
-   "best": 200,
-   "book": "betmgm",
-   "ev": 0.1214
-  },
-  {
-   "name": "Roman Josi",
-   "pos": "D",
-   "matchup": "NSH @ TBL",
-   "model": 0.2178,
-   "market": 0.1817,
-   "blend": 0.1985,
-   "best": 450,
-   "book": "betmgm",
-   "ev": 0.0918
-  },
-  {
-   "name": "Wyatt Johnston",
-   "pos": "F",
-   "matchup": "DAL @ OTT",
-   "model": 0.3678,
-   "market": 0.377,
-   "blend": 0.4,
-   "best": 170,
-   "book": "betrivers",
-   "ev": 0.08
-  }
- ]
+ "top": []
 }
