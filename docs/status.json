@@ -1,5 +1,5 @@
 {
- "fp": "326850abf8e8a983",
+ "fp": "d4adfd66b054acba",
  "missed_slates": 0,
  "missed_games": 0,
  "coverage_window": 14,
@@ -50,18 +50,29 @@
  "slate_date": "2026-12-30",
  "games": 5,
  "skaters": 180,
- "priced": 30,
+ "priced": 157,
  "model_refreshed": "Dec 30, 9:04 AM ET",
- "model_age_min": 341.3,
- "model_state": "fresh",
- "odds_refreshed": "Dec 30, 2:45 PM ET",
+ "model_age_min": 386.3,
+ "model_state": "aging",
+ "odds_refreshed": "Dec 30, 3:30 PM ET",
  "odds_age_min": 0.1,
  "odds_state": "fresh",
- "built": "Dec 30, 2:45 PM ET",
- "built_utc": "2026-12-30T19:45+00:00",
+ "built": "Dec 30, 3:30 PM ET",
+ "built_utc": "2026-12-30T20:30+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "",
  "top": [
+  {
+   "name": "Auston Matthews",
+   "pos": "F",
+   "matchup": "TOR @ LAK",
+   "model": 0.4084,
+   "market": 0.3748,
+   "blend": 0.4147,
+   "best": 155,
+   "book": "circasports",
+   "ev": 0.0575
+  },
   {
    "name": "Alex Tuch",
    "pos": "F",
@@ -72,6 +83,17 @@
    "best": 210,
    "book": "betmgm",
    "ev": 0.0571
+  },
+  {
+   "name": "John Tavares",
+   "pos": "F",
+   "matchup": "TOR @ LAK",
+   "model": 0.2758,
+   "market": 0.2212,
+   "blend": 0.2496,
+   "best": 320,
+   "book": "betmgm",
+   "ev": 0.0483
   },
   {
    "name": "Victor Eklund",
@@ -94,28 +116,6 @@
    "best": 390,
    "book": "draftkings",
    "ev": 0.0442
-  },
-  {
-   "name": "Emil Heineman",
-   "pos": "F",
-   "matchup": "WSH @ NYI",
-   "model": 0.1682,
-   "market": 0.1967,
-   "blend": 0.1895,
-   "best": 430,
-   "book": "betrivers",
-   "ev": 0.0043
-  },
-  {
-   "name": "Tom Wilson",
-   "pos": "F",
-   "matchup": "WSH @ NYI",
-   "model": 0.2377,
-   "market": 0.2106,
-   "blend": 0.2274,
-   "best": 340,
-   "book": "draftkings",
-   "ev": 0.0006
   }
  ]
 }
