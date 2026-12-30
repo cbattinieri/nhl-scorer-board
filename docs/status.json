@@ -1,5 +1,5 @@
 {
- "fp": "d44b929b73b722e7",
+ "fp": "326850abf8e8a983",
  "missed_slates": 0,
  "missed_games": 0,
  "coverage_window": 14,
@@ -50,16 +50,72 @@
  "slate_date": "2026-12-30",
  "games": 5,
  "skaters": 180,
- "priced": 0,
+ "priced": 30,
  "model_refreshed": "Dec 30, 9:04 AM ET",
- "model_age_min": 31.0,
+ "model_age_min": 341.3,
  "model_state": "fresh",
- "odds_refreshed": "Dec 30, 9:35 AM ET",
+ "odds_refreshed": "Dec 30, 2:45 PM ET",
  "odds_age_min": 0.1,
  "odds_state": "fresh",
- "built": "Dec 30, 9:35 AM ET",
- "built_utc": "2026-12-30T14:35+00:00",
+ "built": "Dec 30, 2:45 PM ET",
+ "built_utc": "2026-12-30T19:45+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "",
- "top": []
+ "top": [
+  {
+   "name": "Alex Tuch",
+   "pos": "F",
+   "matchup": "WSH @ NYI",
+   "model": 0.3168,
+   "market": 0.3236,
+   "blend": 0.341,
+   "best": 210,
+   "book": "betmgm",
+   "ev": 0.0571
+  },
+  {
+   "name": "Victor Eklund",
+   "pos": "F",
+   "matchup": "WSH @ NYI",
+   "model": 0.1904,
+   "market": 0.1845,
+   "blend": 0.1901,
+   "best": 450,
+   "book": "draftkings",
+   "ev": 0.0455
+  },
+  {
+   "name": "Ilya Protas",
+   "pos": "F",
+   "matchup": "WSH @ NYI",
+   "model": 0.2129,
+   "market": 0.2041,
+   "blend": 0.2131,
+   "best": 390,
+   "book": "draftkings",
+   "ev": 0.0442
+  },
+  {
+   "name": "Emil Heineman",
+   "pos": "F",
+   "matchup": "WSH @ NYI",
+   "model": 0.1682,
+   "market": 0.1967,
+   "blend": 0.1895,
+   "best": 430,
+   "book": "betrivers",
+   "ev": 0.0043
+  },
+  {
+   "name": "Tom Wilson",
+   "pos": "F",
+   "matchup": "WSH @ NYI",
+   "model": 0.2377,
+   "market": 0.2106,
+   "blend": 0.2274,
+   "best": 340,
+   "book": "draftkings",
+   "ev": 0.0006
+  }
+ ]
 }
