@@ -1,5 +1,5 @@
 {
- "fp": "a2809a0bc27035fe",
+ "fp": "d04e71e7b7cca298",
  "missed_slates": 0,
  "missed_games": 0,
  "coverage_window": 14,
@@ -50,16 +50,72 @@
  "slate_date": "2026-12-31",
  "games": 8,
  "skaters": 288,
- "priced": 0,
+ "priced": 126,
  "model_refreshed": "Dec 31, 9:04 AM ET",
- "model_age_min": 31.1,
+ "model_age_min": 221.3,
  "model_state": "fresh",
- "odds_refreshed": "Dec 31, 9:35 AM ET",
+ "odds_refreshed": "Dec 31, 12:45 PM ET",
  "odds_age_min": 0.1,
  "odds_state": "fresh",
- "built": "Dec 31, 9:35 AM ET",
- "built_utc": "2026-12-31T14:35+00:00",
+ "built": "Dec 31, 12:45 PM ET",
+ "built_utc": "2026-12-31T17:45+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "",
- "top": []
+ "top": [
+  {
+   "name": "Cole Caufield",
+   "pos": "F",
+   "matchup": "MTL @ TBL",
+   "model": 0.3428,
+   "market": 0.3547,
+   "blend": 0.3739,
+   "best": 185,
+   "book": "betrivers",
+   "ev": 0.0656
+  },
+  {
+   "name": "Brayden Point",
+   "pos": "F",
+   "matchup": "MTL @ TBL",
+   "model": 0.3604,
+   "market": 0.3157,
+   "blend": 0.3527,
+   "best": 200,
+   "book": "circasports",
+   "ev": 0.0581
+  },
+  {
+   "name": "Ilya Mikheyev",
+   "pos": "F",
+   "matchup": "MTL @ TBL",
+   "model": 0.2156,
+   "market": 0.1775,
+   "blend": 0.1946,
+   "best": 440,
+   "book": "fanduel",
+   "ev": 0.0508
+  },
+  {
+   "name": "Michael Amadio",
+   "pos": "F",
+   "matchup": "PIT @ OTT",
+   "model": 0.2151,
+   "market": 0.1968,
+   "blend": 0.2087,
+   "best": 400,
+   "book": "betrivers",
+   "ev": 0.0435
+  },
+  {
+   "name": "Jake Guentzel",
+   "pos": "F",
+   "matchup": "MTL @ TBL",
+   "model": 0.3591,
+   "market": 0.3614,
+   "blend": 0.3854,
+   "best": 165,
+   "book": "circasports",
+   "ev": 0.0213
+  }
+ ]
 }
