@@ -1,5 +1,5 @@
 {
- "fp": "80e62eb25e9f4c6a",
+ "fp": "d3b8a19682706c97",
  "missed_slates": 0,
  "missed_games": 0,
  "coverage_window": 14,
@@ -50,16 +50,72 @@
  "slate_date": "2027-01-01",
  "games": 5,
  "skaters": 180,
- "priced": 0,
+ "priced": 33,
  "model_refreshed": "Jan 1, 9:04 AM ET",
- "model_age_min": 31.0,
+ "model_age_min": 221.3,
  "model_state": "fresh",
- "odds_refreshed": "Jan 1, 9:35 AM ET",
+ "odds_refreshed": "Jan 1, 12:45 PM ET",
  "odds_age_min": 0.1,
  "odds_state": "fresh",
- "built": "Jan 1, 9:35 AM ET",
- "built_utc": "2027-01-01T14:35+00:00",
+ "built": "Jan 1, 12:45 PM ET",
+ "built_utc": "2027-01-01T17:45+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "",
- "top": []
+ "top": [
+  {
+   "name": "Carter Verhaeghe",
+   "pos": "F",
+   "matchup": "FLA @ NSH",
+   "model": 0.281,
+   "market": 0.2485,
+   "blend": 0.2721,
+   "best": 270,
+   "book": "betmgm",
+   "ev": 0.0068
+  },
+  {
+   "name": "Filip Forsberg",
+   "pos": "F",
+   "matchup": "FLA @ NSH",
+   "model": 0.3715,
+   "market": 0.3548,
+   "blend": 0.3856,
+   "best": 160,
+   "book": "betmgm",
+   "ev": 0.0026
+  },
+  {
+   "name": "Brady Tkachuk",
+   "pos": "F",
+   "matchup": "FLA @ NSH",
+   "model": 0.3206,
+   "market": 0.3102,
+   "blend": 0.3329,
+   "best": 200,
+   "book": "betmgm",
+   "ev": -0.0013
+  },
+  {
+   "name": "Steven Stamkos",
+   "pos": "F",
+   "matchup": "FLA @ NSH",
+   "model": 0.3243,
+   "market": 0.3611,
+   "blend": 0.3708,
+   "best": 160,
+   "book": "betmgm",
+   "ev": -0.0359
+  },
+  {
+   "name": "Roman Josi",
+   "pos": "D",
+   "matchup": "FLA @ NSH",
+   "model": 0.2167,
+   "market": 0.1838,
+   "blend": 0.1997,
+   "best": 375,
+   "book": "betmgm",
+   "ev": -0.0514
+  }
+ ]
 }
