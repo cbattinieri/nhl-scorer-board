@@ -1,5 +1,5 @@
 {
- "fp": "b8557615aa59aa7b",
+ "fp": "aeb88cc6fbaa6706",
  "missed_slates": 0,
  "missed_games": 0,
  "coverage_window": 14,
@@ -50,16 +50,72 @@
  "slate_date": "2027-01-02",
  "games": 14,
  "skaters": 504,
- "priced": 0,
+ "priced": 32,
  "model_refreshed": "Jan 2, 9:04 AM ET",
- "model_age_min": 31.0,
+ "model_age_min": 161.3,
  "model_state": "fresh",
- "odds_refreshed": "Jan 2, 9:35 AM ET",
+ "odds_refreshed": "Jan 2, 11:45 AM ET",
  "odds_age_min": 0.1,
  "odds_state": "fresh",
- "built": "Jan 2, 9:35 AM ET",
- "built_utc": "2027-01-02T14:35+00:00",
+ "built": "Jan 2, 11:45 AM ET",
+ "built_utc": "2027-01-02T16:45+00:00",
  "url": "https://cbattinieri.github.io/nhl-scorer-board/",
  "top_book": "",
- "top": []
+ "top": [
+  {
+   "name": "Carter Verhaeghe",
+   "pos": "F",
+   "matchup": "MTL @ FLA",
+   "model": 0.2976,
+   "market": 0.25,
+   "blend": 0.2796,
+   "best": 275,
+   "book": "betmgm",
+   "ev": 0.0485
+  },
+  {
+   "name": "Sam Bennett",
+   "pos": "F",
+   "matchup": "MTL @ FLA",
+   "model": 0.2783,
+   "market": 0.2334,
+   "blend": 0.2598,
+   "best": 300,
+   "book": "betmgm",
+   "ev": 0.0392
+  },
+  {
+   "name": "Brady Tkachuk",
+   "pos": "F",
+   "matchup": "MTL @ FLA",
+   "model": 0.3312,
+   "market": 0.3186,
+   "blend": 0.3432,
+   "best": 200,
+   "book": "betmgm",
+   "ev": 0.0296
+  },
+  {
+   "name": "Sam Reinhart",
+   "pos": "F",
+   "matchup": "MTL @ FLA",
+   "model": 0.3705,
+   "market": 0.3593,
+   "blend": 0.3885,
+   "best": 165,
+   "book": "circasports",
+   "ev": 0.0295
+  },
+  {
+   "name": "Aleksander Barkov",
+   "pos": "F",
+   "matchup": "MTL @ FLA",
+   "model": 0.2726,
+   "market": 0.2655,
+   "blend": 0.2812,
+   "best": 260,
+   "book": "circasports",
+   "ev": 0.0123
+  }
+ ]
 }
